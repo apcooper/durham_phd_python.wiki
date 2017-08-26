@@ -7,11 +7,11 @@ Aims:
 - Make sure everyone has an environment in which they can write and run Python.
 - Introduce fundamentals of the language.
 
-You should be able to:
+We'll learn how to:
 - write a basic program using the common elements of standard Python
-- understand the structure of a typical Python program
 - manipulate files and directories
 - generate simple random data, read/write a file and make a plot like this:
+- understand the structure of more complex Python programs
 
 0. [[What is Python|WhatIsPython]]
 1. [[Getting started with Python (at Durham)|Setup]]
