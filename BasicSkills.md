@@ -1,0 +1,46 @@
+# Basic computing skills
+
+To get started with Python for everyday scientific computing, you need to have some understanding of:
+- how to use the command line on a UNIX-like system ('the shell').
+- how to install stuff you find on the web and configure your system to run it.
+
+## A UNIX-like system?
+
+At least for astronomers, there is no prospect of using Windows for work. There are many possible alternatives. The two favourite ones are Linux and OSX. We'll call these 'UNIX-like' for the sake of argument. Familiarity with any of these should enable you to use any of the others easily enough.
+
+## A crash course in the UNIX shell
+
+A text-only interface called a 'shell' is the main way of interacting with UNIX-like systems. There is more than one 'model' of shell; the most common is called `bash`, others include `csh`, `tcsh` and `zsh`. They all share some common commands and work in more-or-less the same way for simple things. Most of what you do with the shell involves running some programs on your system, but you can do some very complicated things with the commands built into the shell itself, including writing small programs. Over time shells have got more sophisticated, but because they're very basic even very old shells hang around for a long time.
+
+If in doubt, `bash` is the best shell (or a more modern shell that works like `bash` but with some extra features, which is most of them). You will often be stuck with `tcsh` when using other people's machines (e.g. supercomputers) and it pays to understand the basic differences, but that's not the most important thing for now. All the following assumes `bash` but 99% is common to all shells you're likely to see.
+
+When you open a terminal window, it will open an instance of one of these shells: you can find out which one by typing `echo $SHELL`. (If the answer is not `bash`, you can switch to `bash` by typing `bash` and then try again).
+
+`echo` is a standard shell command that prints whatever comes after it (try `echo hello`). 
+
+`SHELL` is an _environment variable_; the command `env` prints all the environment variables your shell knows about.
+
+If you type `echo SHELL` you will just print `SHELL`. To substitute the value of the `SHELL` variable into the text that `echo` prints, you need to put a `$` on the front (the technical term for this is 'prepend `$`').
+
+You can define your own environment variables: `export VOLCANO=Vesuvio`
+
+If you are using `csh` or `tcsh`, there is a different command: `setenv VOLCANO Vesuvio`
+
+Then try `echo My favourite volcano is $VOLCANO`.
+
+If you start another terminal and try to print `$VOLCANO`, it won't work unless you define the environment variable again. Each new shell _session_ comes with a default set of environment variables. We'll see how to deal with this later.
+
+Setting environment variables is 50% of the work. All the stuff that gets printed by `env` is used to find programs on your system and to tell those programs how to work with your system. 
+
+## Files and directories
+
+It's useful to run some standard commands every time you create a new shell session. You can set this up by editing some standard files in your _home directory_.
+
+## Shell configuration
+
+
+## Driving Test
+
+Different people use different systems and tolerate different degrees of chaos in how they organise those systems. To check that you can do these things well enough to proceed with everything else in the course, and accomplish something useful at the same time, here is a challenge.
+
+=## Challenge: installing the SExtractor software.
