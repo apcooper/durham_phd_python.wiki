@@ -13,12 +13,13 @@ We'll learn how to:
 - generate simple random data, read/write a file and make a plot like this:
 - understand the structure of more complex Python programs
 
-0. [[What is Python|WhatIsPython]]
-1. [[Getting started with Python (at Durham)|Setup]]
-2. [[Basic Python concepts|BasicConcepts]]
-3. [[Basic input and output||BasicIO]]
-4. [[Making plots|MakingPlots]]
-5. [[Organising longer programs|LongerPrograms]]
+0. [[What is Python?|WhatIsPython]]
+0. [[Basic computing skills|BasicSkills]]
+0. [[Getting started with Python|Setup]]
+0. [[Basic Python concepts|BasicConcepts]]
+0. [[Basic input and output||BasicIO]]
+0. [[Making plots|MakingPlots]]
+0. [[Organising longer programs|LongerPrograms]]
 
 ## Astronomy Course
 
