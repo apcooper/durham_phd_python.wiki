@@ -39,8 +39,8 @@ There are always realistic alternatives to Python plus C/Fortran, but you will b
 * IDL -- what astronomers used before they discovered Python. Mostly awful (and closed source).
 * R -- slightly nicer equivalent to IDL prioritising statistics, still alive.
 * Rust -- an up-and-coming alternative to C++.
-* Julia -- a trendy language designed for data science.
-* Haskell -- a powerful functional language with a brutal learning curve
+* Julia -- an aggressively trendy language designed for scientists.
+* Haskell -- a powerful functional language with a brutal learning curve.
 
 There are way too many other languages to list: https://benchmarksgame.alioth.debian.org/
 
