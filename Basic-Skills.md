@@ -1,5 +1,3 @@
-# Basic computing skills
-
 To get started with Python for everyday scientific computing, you need to have some understanding of:
 - how to use the command line on a UNIX-like system ('the shell').
 - how to install stuff you find on the web and configure your system to run it.
