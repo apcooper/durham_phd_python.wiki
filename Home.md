@@ -32,6 +32,7 @@ Some of you may know more than me about Python already. You're free not to atten
 0. [[Basic input and output||BasicIO]]
 0. [[Making plots|MakingPlots]]
 0. [[Organising longer programs|LongerPrograms]]
+0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
 
 ## Astronomy Course
 
