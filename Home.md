@@ -26,13 +26,13 @@ Some of you may know more than me about Python already. You're free not to atten
 
 ### Outline
 0. [[What is Python?|What Is Python?]]
-0. [[Basic computing skills|BasicSkills]]
+0. [[Basic computing skills|Basic Skills]]
 0. [[Getting started with Python|Setup]]
-0. [[Basic Python concepts|BasicConcepts]]
-0. [[Basic input and output||BasicIO]]
-0. [[Numerical computing with `numpy`|Numpy Intro]]
-0. [[Making plots with `matplotlib`|MakingPlots]]
-0. [[The structure of longer programs|LongerPrograms]]
+0. [[Basic Python concepts|Basic Concepts]]
+0. [[Basic input and output||Basic IO]]
+0. [[Numerical computing with `numpy`|Introduction to numpy]]
+0. [[Making plots with `matplotlib`|Making Plots]]
+0. [[The structure of longer programs|Longer Programs]]
 0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
 
 ## Astronomy Course
