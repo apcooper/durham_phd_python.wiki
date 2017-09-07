@@ -30,7 +30,7 @@ Some of you may know more than me about Python already. You're free not to atten
 0. [[Getting started with Python|Setup]]
 0. [[Basic Python concepts|BasicConcepts]]
 0. [[Basic input and output||BasicIO]]
-0. [[Numerical computing with `numpy`||numpyIntro]]
+0. [[Numerical computing with `numpy`|numpyIntro]]
 0. [[Making plots with `matplotlib`|MakingPlots]]
 0. [[The structure of longer programs|LongerPrograms]]
 0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
