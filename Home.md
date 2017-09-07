@@ -1,18 +1,30 @@
-Welcome to the python_postgrad_2017 wiki!
+Welcome to the Durham (Astronomy) Python Postgrad wiki!
 
 ## Python Introduction
 
-Aims:
+### Aims:
 - Short introduction/background, look at tools for working with Python.
 - Make sure everyone has an environment in which they can write and run Python.
 - Introduce fundamentals of the language.
 
-We'll learn how to:
+### We'll learn how to:
 - write a basic program using the common elements of standard Python
 - manipulate files and directories
-- generate simple random data, read/write a file and make a plot like this:
-- understand the structure of more complex Python programs
+- generate simple random data, read/write a file and make a plot like this: *(insert plot here)*
+- understand the structure of more complex Python programs, including classes and objects
 
+### Philosophy 
+
+Teaching yourself python is easy enough once you get started -- you're expected to do most of the work on your own, using resources your find for yourself online. 
+
+The point of these sessions is to:
+- introduce and focus on the topics most useful for your other courses
+- introduce some useful tactics and resources for figuring things out on your own
+- give the opportunity to compare notes with your colleagues (and me)
+
+Some of you may know more than me about Python already. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know.
+
+### Outline
 0. [[What is Python?|WhatIsPython]]
 0. [[Basic computing skills|BasicSkills]]
 0. [[Getting started with Python|Setup]]
@@ -22,6 +34,8 @@ We'll learn how to:
 0. [[Organising longer programs|LongerPrograms]]
 
 ## Astronomy Course
+
+This second part of the course introduces some Python packages for scientific computing and astronomy specifically.
 
 ## Resources
 
