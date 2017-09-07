@@ -25,7 +25,7 @@ The point of these sessions is to:
 Some of you may know more than me about Python already. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know.
 
 ### Outline
-0. [[What is Python?|What Is Python?]]
+0. [[What is Python?|About Python]]
 0. [[Basic computing skills|Basic Skills]]
 0. [[Getting started with Python|Setup]]
 0. [[Basic Python concepts|Basic Concepts]]
