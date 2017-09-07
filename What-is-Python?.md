@@ -1,5 +1,3 @@
-# What is Python?
-
 ## Outline
 - Python in a nutshell
 - The zoo of languages 
@@ -19,7 +17,7 @@ Refer to wikipedia...
 
 These are only 3 of a gazillion programming languages.
 
-### The ecological niche of Python
+## The ecological niche of Python
 
 Python is popular with scientists in large part because:
 
