@@ -25,12 +25,12 @@ The point of these sessions is to:
 Some of you may know more than me about Python already. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know.
 
 ### Outline
-0. [[What is Python?|WhatIsPython]]
+0. [[What is Python?|What Is Python?]]
 0. [[Basic computing skills|BasicSkills]]
 0. [[Getting started with Python|Setup]]
 0. [[Basic Python concepts|BasicConcepts]]
 0. [[Basic input and output||BasicIO]]
-0. [[Numerical computing with `numpy`|numpyIntro]]
+0. [[Numerical computing with `numpy`|Numpy Intro]]
 0. [[Making plots with `matplotlib`|MakingPlots]]
 0. [[The structure of longer programs|LongerPrograms]]
 0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
