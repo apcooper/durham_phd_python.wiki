@@ -42,7 +42,7 @@ There are always realistic alternatives to Python plus C/Fortran, but you will b
 
 There are way too many other (potentially useful!) languages to list: https://benchmarksgame.alioth.debian.org/
 
-Here's a couple of plots of the number of questions about the languages above on the [StackOverflow](https://insights.stackoverflow.com/trends) website as a function of time. First the major languages:
+Here's a couple of [plots](https://insights.stackoverflow.com/trends) showing the fraction of questions on the [StackOverflow](http://stackoverflow.com) website each month that are about the languages mentioned above. First the major ones:
 
 <img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow.svg">
 
@@ -50,7 +50,7 @@ Then some minor ones (`numpy` is a python package for numerical computing):
 
 <img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow_minor.svg">
 
-Questions on stackoverflow are an indication of how many people *use* each language, not how `good` any of them are.
+Questions on StackOverflow are an indication of how many people *use* each language, not how 'good' any of them are. Python overtook java in 2017, the only more commonly-asked-about language is javascript. An appreciation of python is almost essential for any job in data science.
 
 ## Approaches to programming
 
