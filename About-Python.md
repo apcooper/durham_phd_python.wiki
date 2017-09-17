@@ -40,9 +40,17 @@ There are always realistic alternatives to Python plus C/Fortran, but you will b
 * Julia -- an aggressively trendy language designed for scientists.
 * Haskell -- a powerful functional language with a brutal learning curve.
 
-There are way too many other languages to list: https://benchmarksgame.alioth.debian.org/
+There are way too many other (potentially useful!) languages to list: https://benchmarksgame.alioth.debian.org/
+
+Here's a couple of plots of the number of questions about the languages above on the [StackOverflow](https://insights.stackoverflow.com/trends) website as a function of time. First the major languages:
 
 <img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow.svg">
+
+Then some minor ones (`numpy` is a python package for numerical computing):
+
+<img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow_minor.svg">
+
+Questions on stackoverflow are an indication of how many people *use* each language, not how `good` any of them are.
 
 ## Approaches to programming
 
