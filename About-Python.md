@@ -42,7 +42,7 @@ There are always realistic alternatives to Python plus C/Fortran, but you will b
 
 There are way too many other languages to list: https://benchmarksgame.alioth.debian.org/
 
-<img src="http://astro.dur.ac.uk/~dph3apc/offsite_host/python_trends_stackoverflow.svg" width="100%" height="144">
+<img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow.svg">
 
 ## Approaches to programming
 
