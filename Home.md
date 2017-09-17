@@ -17,6 +17,8 @@ Welcome to the Durham (Astronomy) Python Postgrad wiki!
 
 Teaching yourself python is easy enough once you get started -- you're expected to do most of the work on your own, using resources your find for yourself online. 
 
+The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading documentation and other people's code is (usually) helpful too.
+
 The point of these sessions is to:
 - introduce and focus on the topics most useful for your other courses
 - introduce some useful tactics and resources for figuring things out on your own
@@ -38,6 +40,13 @@ Some of you may know more than me about Python already. You're free not to atten
 ## Astronomy Course
 
 This second part of the course introduces some Python packages for scientific computing and astronomy specifically.
+
+### Outline
+0. Astropy
+0. Large files with HDF5
+0. Python on (Durham) clusters
+0. Distributed computing with Dask
+0. [[Other packages worth investigating|Other Packages Worth Investigating]]
 
 ## Resources
 
