@@ -41,8 +41,11 @@ This second part of the course introduces some Python packages for scientific co
 
 ## Resources
 
+### Tutorials
 https://lectures.quantecon.org/py/index.html
 
+### Editors
+https://atom.io/
 
 ## TODO:
 - expand setup instructions to be self-supporting
