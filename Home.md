@@ -2,7 +2,7 @@ Welcome to the Durham (Astronomy) Python Postgrad wiki!
 
 ## Python Introduction
 
-### Aims:
+### Aims
 - Short introduction/background, look at tools for working with Python.
 - Make sure everyone has an environment in which they can write and run Python.
 - Introduce fundamentals of the language.
@@ -41,9 +41,11 @@ This second part of the course introduces some Python packages for scientific co
 
 ## Resources
 
+https://lectures.quantecon.org/py/index.html
 
-TODO:
+
+## TODO:
 - expand setup instructions to be self-supporting
 
-
 Links to useful python tutorials:
+
