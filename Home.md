@@ -52,6 +52,7 @@ This second part of the course introduces some Python packages for scientific co
 
 ### Tutorials
 https://lectures.quantecon.org/py/index.html
+http://python101.pythonlibrary.org/index.html
 
 ### Editors
 https://atom.io/
