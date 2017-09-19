@@ -42,7 +42,7 @@ You can define your own environment variables: `export MYCOLOUR=green`
 
 If you are using `csh` or `tcsh`, there is a different command: `setenv MYCOLOUR green`
 
-Then try `echo My favourite colour is $MYCOLOUR`.
+Then try this command: `echo My favourite colour is $MYCOLOUR`.
 
 If you start another terminal and try to `echo $MYCOLOUR`, it won't work, unless you define the environment variable again. Each new shell _session_ comes with a default set of environment variables. We'll see how to deal with this later.
 
