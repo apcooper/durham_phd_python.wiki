@@ -166,11 +166,14 @@ It's not always easy to work out where all these entries come from, but that doe
 The environment variable `PYTHONPATH` works in the same way as the shell's `PATH`, but for python files. Like path, it's supposed to be set by the user, so by default it's empty. Any directory in `PYTHONPATH` (entries are separated by ';') will end up in `sys.path`, with higher priority than all the Python default search paths.
 
 To make good use of this, it's a good idea to keep your own modules (i.e. code that you want to include in other projects with `import`) under a directory like `~/projects/code/python`. For example, you might have two modules, say `~/projects/code/python/plot_tools` and `~/projects/code/python/astro_routines`. If you set `PYTHONPATH` (for example, in `~/.profile`) with something like
+
 ```
 export PYTHONPATH=~/projects/code/python
 ```
+
 then you will be able to
-```
+
+```python
 import plot_tools
 import astro_routines
 ```
@@ -222,16 +225,17 @@ print(x)
 
 The value of x will be different in Python2 and Python3. [(gory details)](http://eli.thegreenplace.net/2015/the-scope-of-index-variables-in-pythons-for-loops/).
 
+If you use a variable name that isn't defined in the current scope, Python will look for it in a higher-level scope:
 
-If a variable is used that isn't defined in the current scope, Python will look for it in a higher-level scope:
-
-In [ ]:
+```python
 x = 10
 def a_function(z):
     return z+x
 print(a_function(10))
 print(x)
-In [ ]:
+```
+
+```python
 x = list()
 def a_new_function(z):
     return x.append(z)
@@ -242,18 +246,46 @@ a_new_function(20)
 print(x)
 a_new_function(30)
 print(x)
-You can explicitly force variables to be global like this:
-In [ ]:
+```
+
+You can explicitly force variables in a nested scope to be global like this:
+
+```python
 x = 10
+print(x)
 def a_function(z):
     global x
-    return z+x
-
-print(a_function(100))
+    x = 100
+    return x+z
+print(a_function(2000))
 print(x)
+```
 What happens if you change the function argument from z to x in the def statement in the example above?
-import statements can go anywhere in python files, but they're usually grouped together at the top. The scope of names of imported modules/functions/variable names depends on where the import statement appears.
-In [ ]:
+
+You don't even need to assign the variable in the higher scope first:
+
+```python
+def a_function(z):
+    global x
+    x = 100
+    return x+z
+print(a_function(2000))
+print(x)
+
+def another_function(y):
+    global x
+    return x*y
+print(another_function(5))
+print(x)
+```
+
+If this looks confusing to you, that's because it is. Its common to see module-level variables *used* in the functions within a module but it's **quite rare** (in my experience) to see them marked as `global` and modified. This is all `global` does.
+
+Global variables are usually considered (poor design)[http://wiki.c2.com/?GlobalVariablesAreBad] and can usually be avoided. In Python the idea of a 'global' variable is much more limited anyway (think about a program made of two modules -- can each of them see variables declared as `global` in a function of the other module?). For this reason the temptation to use them is a lot less than in some other languages.
+
+`import` statements can go anywhere in python files, but they're usually grouped together at the top. The scope of names of imported modules/functions/variable names depends on where the import statement appears.
+
+```python
 import math as m
 
 def matrix_loop():
@@ -266,9 +298,13 @@ def matrix_loop():
 
 matrix_loop()
 print('In the toplevel scope, m is: %s'%(type(m)))
-4.3 globals() and locals()
-These a builtin functions that are occassionaly useful. They return dictionaries, the keys of which are all the varaibles defined in the global (top level) and local scope, respectively.
-In [ ]:
+```
+
+### globals() and locals()
+
+These a builtin functions that are occasionally useful. They return dictionaries, the keys of which are all the variables defined in the global (top level) and local scope, respectively.
+
+```python
 x = 5 
 print(globals()['x'])
 print(locals()['x'])
@@ -279,8 +315,11 @@ def a_function(x):
 a_function(42)
 print(globals()['x'])
 print(locals()['x'])
+```
+
 Sometimes I've used this as a way to call particular functions chosen at runtime -- for example, depending on some input from the user, or a command line parameter. You could do the same thing with if statements, as long as you know the name of each function when you write the program...
-In [33]:
+
+```python
 def function_a(): print('Function A!')
 def function_b(): print('Function B!')
 def function_c(): print('Function C!')
@@ -294,8 +333,15 @@ def pick_a_function(letter):
 
 for x in 'abcde':
     pick_a_function(x)
+```
+
+This should produce:
+```
 Function A!
 Function B!
 Function C!
 No such function: d
 No such function: e
+```
+
+### Nested functions
