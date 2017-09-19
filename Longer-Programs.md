@@ -1,6 +1,6 @@
 ## An example program
 
-Here is a simple but representative example of a complete Python program.
+Here is a simple but representative example of a complete Python program that has one function in it.
 
 ```python
 # Import modules
@@ -20,12 +20,13 @@ def complicated_function(x,y):
 
     In this case something complicated is computing the natural log of the
     following function:
-        (x+y)*(Y/Z)    
+        (x+y)*(Y/100)    
     Also prints the current working directory, for no good reason.
  
     Args:
         x (float): a number (to do something complicated with).
         y (float): also a number involved in the complicated calculation.
+
     Returns:
         float: the complicated answer.
     """
@@ -35,7 +36,21 @@ def complicated_function(x,y):
     Z = 100.0
     r = math.log((x+y)*Y/Z)
     return r
+
+def what_is_z():
+    return Z
 ```
+
+Run these lines in ipython, then call the functions in the following order. What do you expect the result of the second call to `what_is_z()` to be?
+```
+what_is_z()
+complicated_function(1,2)
+what_is_z()
+```
+
+Important things:
+- complex programs are built by combining modules using `import` statements.
+- the same names (`Z` in this example) can be assigned to different variables in different places.
 
 ##  Modules, packages and namespaces
 
@@ -148,30 +163,44 @@ print(sys.path)
 
 It's not always easy to work out where all these entries come from, but that doesn't matter. What matters is being able to tell python where to find packages that you have installed (which are usually grouped in a small number of places) and packages/scripts you have written yourself (which could be anywhere).
 
-The environment variable PYTHONPATH works in the same way as the shell's PATH, but for python files. Like path, it's supposed to be set by the user, so by default it's empty. Any directory in PYTHONPATH (entries are separated by ';') will end up in sys.path, with higher priority than all the Python default search paths.
-To make good use of this, it's a good idea to keep your own modules (i.e. code that you want to include in other projects with import) under a directory like ~/projects/code/python. For example, you might have two modules like ~/projects/code/python/plot_tools and ~/projects/code/python/astro_routines. If you set PYTHONPATH (for example, in ~/.profile) with something like
+The environment variable `PYTHONPATH` works in the same way as the shell's `PATH`, but for python files. Like path, it's supposed to be set by the user, so by default it's empty. Any directory in `PYTHONPATH` (entries are separated by ';') will end up in `sys.path`, with higher priority than all the Python default search paths.
+
+To make good use of this, it's a good idea to keep your own modules (i.e. code that you want to include in other projects with `import`) under a directory like `~/projects/code/python`. For example, you might have two modules, say `~/projects/code/python/plot_tools` and `~/projects/code/python/astro_routines`. If you set `PYTHONPATH` (for example, in `~/.profile`) with something like
+```
 export PYTHONPATH=~/projects/code/python
+```
 then you will be able to
+```
 import plot_tools
 import astro_routines
-in any Python script (provided those directories are marked as Python modules by including an __init__.py file).
-Tools like pip and conda have their own way of getting the places where they install files into sys.path.
-The current working directory is always the first place python will look, even if it's not on sys.path.
-sys.path is a list that is made when your script runs, so if all else fails (or you just want a quick hack) you can modify it directly.
-In [ ]:
+```
+in any Python script (provided those directories are marked as Python modules, by including an `__init__.py` file in each of them).
+
+Tools like `pip` and `conda` have their own way of getting the places where they install files into `sys.path`.
+The current working directory is always the first place python will look, even if it's not on `sys.path`.
+`sys.path` is a list that is made when your script runs, so if all else fails (or you just want a quick hack) you can modify it directly.
+
+```python
 sys.path.append('/my/custom/path')
-sys.path
-4.2 Scope
-The value associated with a variable name at any specific point in the code depends on where that name was last defined -- in jargon, it depends on the scope. The 'main' (outer) block of each module/script defines a scope for that module, and any functions and classes define a new scope.
-In [ ]:
+print(sys.path)
+```
+
+### Scope
+
+The value associated with a variable name at any specific point in the code depends on where that name was last defined -- in jargon, it depends on the **scope**. The 'main' (outer) block of each module/script defines a scope for that module, and any functions and classes define a new scope.
+
+```python
 y = 1
 x = 10 # This 'x' ...
 def a_function(z):
     x = 1000  # ...is in a different scope to this x 
     return z + x
 print(x)
+```
+
 The most confusing cases occur within class definitions, lambdas and nested functions, otherwise it's straightforward. There is a discussion of the general rules of Python scope in this StackOverflow post. The reason to know about this is that there are some traps:
-In [ ]:
+
+```
 # Before you run this, think about what you expect it to print
 x = 100
 y = 0
@@ -179,8 +208,23 @@ for x in range(0,10):
     y = y + x
 print(y)
 print(x)
-Watch out for this. The result will be different in Python 3, where loop variables also define a separate scope.
+```
+
+Watch out for this (this is different from how other languages work). How about the following?
+
+```
+x = 100
+y = 0
+z = [ y+x for x in range(0,10) ] 
+print(y)
+print(x)
+```
+
+The value of x will be different in Python2 and Python3. [(gory details)](http://eli.thegreenplace.net/2015/the-scope-of-index-variables-in-pythons-for-loops/).
+
+
 If a variable is used that isn't defined in the current scope, Python will look for it in a higher-level scope:
+
 In [ ]:
 x = 10
 def a_function(z):
