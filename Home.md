@@ -24,7 +24,7 @@ The point of these sessions is to:
 - introduce some useful tactics and resources for figuring things out on your own
 - give the opportunity to compare notes with your colleagues (and me)
 
-Some of you may know more than me about Python already. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know.
+Some of you may already know more about Python than we'll have time to cover. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know, and suggest improvements to the course material.
 
 ### Outline
 0. [[What is Python?|About Python]]
