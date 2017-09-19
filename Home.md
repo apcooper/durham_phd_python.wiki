@@ -57,7 +57,9 @@ This second part of the course introduces some Python packages for scientific co
 - http://python101.pythonlibrary.org/index.html
 
 ### Editors
-https://atom.io/
+
+- [Discussion of Python editors.](https://www.fullstackpython.com/development-environments.html)
+- https://atom.io/
 
 ## TODO:
 - expand setup instructions to be self-supporting
