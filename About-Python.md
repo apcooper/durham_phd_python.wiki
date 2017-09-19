@@ -11,6 +11,7 @@ Refer to wikipedia...
 
 ## The zoo of languages
 
+Compared to Python:
 * `C/C++` is harder for humans to read and write, harder to learn, but fast and comprehensive.
 * `Fortran` is easier to read and fast, but more restricted than `C`
 * `Python` is easy to read, easy to write, comprehensive and flexible, but much slower.
