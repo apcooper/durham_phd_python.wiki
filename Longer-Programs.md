@@ -3,7 +3,7 @@
 Here is a simple but representative example of a complete Python program that has one function in it.
 
 ```python
-# Import modules
+# Import modulesp
 import sys
 import math
 
@@ -203,7 +203,7 @@ print(x)
 
 The most confusing cases occur within class definitions, lambdas and nested functions, otherwise it's straightforward. There is a discussion of the general rules of Python scope in this StackOverflow post. The reason to know about this is that there are some traps:
 
-```
+```python
 # Before you run this, think about what you expect it to print
 x = 100
 y = 0
@@ -215,7 +215,7 @@ print(x)
 
 Watch out for this (this is different from how other languages work). How about the following?
 
-```
+```python
 x = 100
 y = 0
 z = [ y+x for x in range(0,10) ] 
@@ -281,7 +281,7 @@ print(x)
 
 If this looks confusing to you, that's because it is. Its common to see module-level variables *used* in the functions within a module but it's **quite rare** (in my experience) to see them marked as `global` and modified. This is all `global` does.
 
-Global variables are usually considered (poor design)[http://wiki.c2.com/?GlobalVariablesAreBad] and can usually be avoided. In Python the idea of a 'global' variable is much more limited anyway (think about a program made of two modules -- can each of them see variables declared as `global` in a function of the other module?). For this reason the temptation to use them is a lot less than in some other languages.
+Global variables are usually considered [poor design](http://wiki.c2.com/?GlobalVariablesAreB]d) and can usually be avoided. In Python the idea of a 'global' variable is much more limited anyway (think about a program made of two modules -- can each of them see variables declared as `global` in a function of the other module?). For this reason the temptation to use them is a lot less than in some other languages.
 
 `import` statements can go anywhere in python files, but they're usually grouped together at the top. The scope of names of imported modules/functions/variable names depends on where the import statement appears.
 
