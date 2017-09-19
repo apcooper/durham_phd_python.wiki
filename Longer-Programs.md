@@ -81,19 +81,25 @@ from math import sqrt as math_sqrt
 print(sqrt(2))
 print(math_sqrt(2))
 ```
+
 ```
 S.Q.R.T.: 2
 1.41421356237
 ```
-You can also do this, but usually you should **not** do this:
+
+You can also do the following, **but usually you should not do this**:
+
 ```python
 from math import *  # Imports _everything_ from the math module into the local namespace.
 sqrt(2)
 ```
+
 ```
 1.4142135623730951
 ```
-Making effective use of namespaces is one reason to avoid using from module_x import * (unless you have a very good reason). It makes it much easier to see where functions are coming from, and it avoid accidentally re-assigning (or unknowingly defining) local variables with whatever happens to be in the module you're importing.
+
+Making effective use of namespaces is one reason to avoid using `from module_x import *` (unless you have a very good reason to do so). Namespaces make it much easier to see where functions are coming from, and avoid accidentally re-assigning (or unknowingly defining) local variables with whatever happens to be in the module you're importing. You should understand why the following is different to the example above:
+
 ```python
 pi = 3.0
 
@@ -101,34 +107,47 @@ from math import *
 print('In the local namespace, pi=%f'%(pi))
 print('In the math module namespace, pi=%f'%(math.pi))
 print('pi == math.pi? %s'%(pi==math.pi))
-Packages can organize related modules. For example, the os package has the module path:
-In [ ]:
+```
+
+**Packages** can be used to organize related modules. For example, the `os` package has the module `path`:
+
+```python
 import os
 print(os.path.join('hello','world'))
 
 import os.path as op
 print(op.join('hello','world'))
-To make a package, you just need to put a .py file with some code in it (the module) in a directory with the name you want for the package, and write an empty file called __init__.py in that directory.
-In [ ]:
-# Write the module using the shell
-!mkdir mymodule
-!rm mymodule/*.py*
-!echo
-!echo 'def myfunc():\n    print("This is a function in my module!")' >> mymodule/myroutines.py
-!cat mymodule/myroutines.py
-!touch mymodule/__init__.py
-!echo
-!tree ./mymodule
-!echo
+```
 
-# Now some python:
+To make a package, you just need to put a `.py` file with some code in it (the module) in a directory with the name you want for the package, and write an empty file called `__init__.py` in that directory. Here is a set of shell commands that writes a module -- you can run these in sequence in your terminal.
+
+```bash
+mkdir mymodule
+rm mymodule/*.py*
+echo 'def myfunc():\n    print("This is a function in my module!")' >> mymodule/myroutines.py
+touch mymodule/__init__.py
+tree ./mymodule
+```
+
+Now some Python to use that module:
+
+```python
 import mymodule.myroutines as my
-my.myfunc()
-You can read about what the __init__.py file does, and more about how to make packages here.
-Python has a list of directories that it searches (in order) for modules when you import something. This list is stored as sys.path:
-In [ ]:
-sys.path
+print(my.myfunc())
+```
+
+You can read about what the `__init__.py` file does, and more about how to make packages here.
+
+## Finding modules: the PYTHONPATH
+
+Python has a list of directories that it searches (in order) for modules when you import something. This list is stored as `sys.path`. See what your `sys.path` has in it:
+
+```python
+print(sys.path)
+```
+
 It's not always easy to work out where all these entries come from, but that doesn't matter. What matters is being able to tell python where to find packages that you have installed (which are usually grouped in a small number of places) and packages/scripts you have written yourself (which could be anywhere).
+
 The environment variable PYTHONPATH works in the same way as the shell's PATH, but for python files. Like path, it's supposed to be set by the user, so by default it's empty. Any directory in PYTHONPATH (entries are separated by ';') will end up in sys.path, with higher priority than all the Python default search paths.
 To make good use of this, it's a good idea to keep your own modules (i.e. code that you want to include in other projects with import) under a directory like ~/projects/code/python. For example, you might have two modules like ~/projects/code/python/plot_tools and ~/projects/code/python/astro_routines. If you set PYTHONPATH (for example, in ~/.profile) with something like
 export PYTHONPATH=~/projects/code/python
