@@ -4,7 +4,7 @@ To get started with Python for everyday scientific computing, you need to have s
 
 ## A UNIX-like system?
 
-At least for astronomers, there is no prospect of using Windows for work. The most viable alternatives are Linux and OSX. Either is fine, almost everyone uses one or both of these for their daily work. We'll call these 'UNIX-like' (since we're not being too [pedantic](https://en.wikipedia.org/wiki/Unix-like)). Familiarity with any UNIX-like system should enable you to use any of the others easily enough.
+At least for astronomers, there is no prospect of using Windows for work. The most viable alternatives are Linux and OSX. Either is fine, almost everyone uses one or both of these for their daily work. We'll call these ['Unix-like'](https://en.wikipedia.org/wiki/Unix-like)). Familiarity with any UNIX-like system should enable you to use any of the others easily enough.
 
 ## The shell
 
