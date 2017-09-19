@@ -20,7 +20,7 @@ A text-only interface called a 'shell' is the main way of interacting with UNIX-
 - Understand the role of environment variables, particularly $PATH, and how to show/set/modify them.
 - Understand the *basics* of configuration files like .bashrc and .profile
 
-This is a basic, old-fashioned shell tutorial: http://freeengineer.org/learnUNIXin10minutes.html
+This is a basic, old-fashioned shell tutorial: https://csg.sph.umich.edu/docs/hints/learnUNIXin10minutes.html 
 
 Some supplementary notes of mine follow below.
 
