@@ -9,6 +9,13 @@
 
 Refer to wikipedia...
 
+### Facts of life
+
+There are always realistic alternatives, but:
+
+- If you want a job in astronomy, you *should* learn Python, and the more you know the better.
+- If you want a job in industrial Data Science you almost certainly *must* learn Python, and *should* be proactive about constantly improving your skills.
+
 ## The zoo of languages
 
 Compared to Python:
