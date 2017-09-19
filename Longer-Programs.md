@@ -345,3 +345,6 @@ No such function: e
 ```
 
 ### Nested functions
+
+
+## Challenge: Simple caching
