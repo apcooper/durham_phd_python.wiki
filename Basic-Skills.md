@@ -8,7 +8,7 @@ At least for astronomers, there is no prospect of using Windows for work. The mo
 
 ## The shell
 
-A text-only interface called a 'shell' is the main way of interacting with UNIX-like systems. There is more than one 'model' of shell; the most common is called `bash`, others include `csh`, `tcsh` and `zsh`. They all share some common commands and work in more-or-less the same way for simple things. Most of what you do with the shell involves running some programs on your system, but you can do some very complicated things with the commands built into the shell itself, including writing small programs. 
+A text-only interface called a 'shell' is the main way of interacting with UNIX-like systems. You interact with the shell through a 'terminal' program -- you type stuff into the terminal, the shell runs some commands, and prints the output back to the terminal. There is more than one 'model' of shell; the most common is called `bash`, others include `csh`, `tcsh` and `zsh`. They all share some common commands and work in more-or-less the same way for simple things. Most of what you do with the shell involves running some programs on your system, but you can do some very complicated things with the commands built into the shell itself, including writing small programs. 
 
 ## As a minimum, you should:
 
@@ -19,6 +19,7 @@ A text-only interface called a 'shell' is the main way of interacting with UNIX-
 - Be able to use at least one common non-graphical text editor like emacs or vim.
 - Understand the role of environment variables, particularly $PATH, and how to show/set/modify them.
 - Understand the *basics* of configuration files like .bashrc and .profile
+- Understand the basics of shell instructions to redirect output ('redirects' and 'pipes')
 
 This is a basic, old-fashioned shell 'tutorial' (really a list of things you can do and very short examples of how to do them, with no explanations): https://csg.sph.umich.edu/docs/hints/learnUNIXin10minutes.html 
 
