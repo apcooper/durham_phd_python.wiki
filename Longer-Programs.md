@@ -1,4 +1,4 @@
-## Program structure
+## An example program
 
 Here is a simple but representative example of a complete Python program.
 
@@ -37,27 +37,40 @@ def complicated_function(x,y):
     return r
 ```
 
-4.1 Modules, packages and namespaces
+##  Modules, packages and namespaces
+
 Modules are sets of variables, classes and functions that can be included in other Python scripts with the import statement. Packages are collections of related modules. We've already seen several examples, like os, sys and math, which are part of the Python standard library.
-Modules define a namespace, so you can use the name of the module followed by a . to distinguish functions and variables defined in the scope of the module from variables (possibly with the same name) defined in other scopes. For example:
-In [29]:
+
+Modules define a namespace, so you can use the name of the module followed by a `.` to distinguish functions and variables defined in the scope of the module from variables (possibly with the same name) defined in other scopes. For example:
+
+```python
 pi = 3.0
 
 import math
 print('In the local namespace, pi=%f'%(pi))
 print('In the math module namespace, pi=%f'%(math.pi))
 print('pi == math.pi? %s'%(pi==math.pi))
+```
+should output
+```
 In the local namespace, pi=3.000000
 In the math module namespace, pi=3.141593
 pi == math.pi? False
+````
+
 You can choose to import specific items from a module into the local namespace using from x import y:
-In [ ]:
+
+```python
 from math import log10
 log10 == math.log10
 log10(2.0)
+```
+
 This has a small speed advantage (it imports faster, especially if the module is huge, and executes very slightly faster).
+
 You can also rename modules and things you import from modules. This is useful if the module has a long name, or you want to remember which module a particular function comes from or avoid conflicts.
-In [31]:
+
+```python
 import math as m
 m.log10(2)
 
@@ -67,16 +80,21 @@ from math import sqrt as math_sqrt
 
 print(sqrt(2))
 print(math_sqrt(2))
+```
+```
 S.Q.R.T.: 2
 1.41421356237
-You can also do this, but usually you should not do this:
-In [32]:
+```
+You can also do this, but usually you should **not** do this:
+```python
 from math import *  # Imports _everything_ from the math module into the local namespace.
 sqrt(2)
-Out[32]:
+```
+```
 1.4142135623730951
+```
 Making effective use of namespaces is one reason to avoid using from module_x import * (unless you have a very good reason). It makes it much easier to see where functions are coming from, and it avoid accidentally re-assigning (or unknowingly defining) local variables with whatever happens to be in the module you're importing.
-In [ ]:
+```python
 pi = 3.0
 
 from math import *
