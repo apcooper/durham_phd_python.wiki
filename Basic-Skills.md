@@ -55,8 +55,15 @@ It's useful to run some standard commands every time you create a new shell sess
 
 ## Shell configuration
 
+## Other things you'll need to know sooner or later
+
+These aren't basic, but they're valuable topics to learn about.
+
+- `make` and Makefiles
+- Compilers, linkers and `$LD_LIBRARY_PATH`
+
 ## Driving Test
 
 Different people use different systems and tolerate different degrees of chaos in how they organise those systems. To check that you can do these things well enough to proceed with everything else in the course, and accomplish something useful at the same time, here is a challenge.
 
-=## Challenge: installing the SExtractor software.
+### Challenge: installing the SExtractor software.
