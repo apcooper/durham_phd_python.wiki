@@ -35,6 +35,7 @@ Some of you may know more than me about Python already. You're free not to atten
 0. [[Numerical computing with `numpy`|Introduction to numpy]]
 0. [[Making plots with `matplotlib`|Making Plots]]
 0. [[The structure of longer programs|Longer Programs]]
+0. [[Performance and Profile|Performance and Profiling]]
 0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
 
 ## Astronomy Course
