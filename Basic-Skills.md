@@ -35,7 +35,9 @@ When you open a terminal window, it will open an instance of one of these shells
 
 `echo` is a standard shell command that prints whatever comes after it (try `echo hello`). 
 
-`SHELL` is an _environment variable_; the command `env` prints all the environment variables your shell knows about.
+## Environment variables
+
+In the example above, `SHELL` is an _environment variable_; the command `env` prints all the environment variables your shell knows about.
 
 If you type `echo SHELL` you will just print `SHELL`. To substitute the value of the `SHELL` variable into the text that `echo` prints, you need to put a `$` on the front (the technical term for this is 'prepend `$`').
 
