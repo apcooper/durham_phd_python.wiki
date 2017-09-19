@@ -20,15 +20,17 @@ def complicated_function(x,y):
 
     In this case something complicated is computing the natural log of the
     following function:
-        (x+y)*(Y/Z)
-
+        (x+y)*(Y/Z)    
+    Also prints the current working directory, for no good reason.
+ 
     Args:
         x (float): a number (to do something complicated with).
         y (float): also a number involved in the complicated calculation.
     Returns:
         float: the complicated answer.
     """
-    
+    print('The current directory is {0}'.format(getcwd()))
+
     # The complicated thing
     Z = 100.0
     r = math.log((x+y)*Y/Z)
