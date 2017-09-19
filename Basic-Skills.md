@@ -31,7 +31,7 @@ Over time, shells have become more sophisticated, but the older shells are still
 
 If in doubt, `bash` is the best shell (more modern shells are often work in a similar way to `bash` but with some extra features). You will often be stuck with `tcsh` when using other people's machines (e.g. supercomputers) and it pays to understand the basic differences -- these are usually learned through bitter experience. All the following assumes `bash` but 99% is common to all shells you're likely to see.
 
-When you open a terminal window, it will open an instance of one of these shells: you can find out which one by typing `echo $SHELL`. (If the answer is not `bash`, you can switch to `bash` by typing `bash` and then try again).
+When you open a terminal, it will start an instance of one of these shells: you can find out which one by typing `echo $SHELL`. (If the answer is not `bash`, you can switch to `bash` by typing `bash` and then try again).
 
 `echo` is a standard shell command that prints whatever comes after it (try `echo hello`). 
 
