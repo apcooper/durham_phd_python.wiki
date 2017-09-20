@@ -1,6 +1,6 @@
 ## An example program
 
-Here is a simple but representative example of a complete Python program that has one function in it.
+Here is a simple but representative example of a complete Python program that has two functions in it.
 
 ```python
 # Import modulesp
@@ -346,5 +346,110 @@ No such function: e
 
 ### Nested functions
 
+**TODO**
+
+###  Memory, copies and references to variables
+
+It's important to understand and manage the resources (CPU time, memory and disk space) that your programs use. Over-optimizing these can be unproductive, but not optimizing them at all can be catastrophic. We'll deal with memory first, and look at CPU and disk space later.
+
+In languages like C, you have to know where every bit of data actually 'lives' in memory. In those languages there is a very clear difference between the value of a variable and a reference (or pointer) to the location in memory where that value is stored. In Python, that distinction is mostly hidden from you. This only becomes really important when working with very large arrays of data, but it will help to know some basics in standard Python first.
+
+The id() built-in function gives you a number that refers to the location in memory associated with a Python variable (it's just an arbitrary number, called a hash, not a memory address or anything like that).
+
+```python
+a = 1
+b = 1
+print(a,b)
+print('ID of a: %d'%id(a))
+print('ID of b: %d'%id(b))
+```
+```
+(1, 1)
+ID of a: 4299172024
+ID of b: 4299172024
+```
+```python
+b = b + 1
+print(a,b)
+print('ID of a: %d'%id(a))
+print('ID of b: %d'%id(b))
+```
+```
+(1, 2)
+ID of a: 4299172024
+ID of b: 4299172000
+```
+
+The distinction between references and copies is most relevant to lists and similar objects. The following is the most important thing to remember about all this:
+
+```python
+a = [1,2,3,4]
+b = a
+b[2] = 'Something else!'
+print(a)
+print(b)
+```
+```
+[1, 2, 'Something else!', 4]
+[1, 2, 'Something else!', 4]
+```
+
+The most generally safe way to copy values, rather than assign multiple references to the same thing, is using the copy function in the copy standard library module.
+
+```python
+import copy
+a = [1,2,3,4]
+b = copy.copy(a)
+b[2] = 'Something else!'
+print(a)
+print(b)
+```
+
+In some cases, including lists, it's possible (but in principle a waste of time and memory) to make a copy by creating a new object initialized with the values of the old one:
+
+```python
+a = [1,2,3,4]
+b = list(a)
+b[2] = 'Something else!'
+print(a)
+print(b)
+```
+
+In C or Fortran, you also have to specifically create and delete (allocate and deallocated) blocks in memory to store the variables you want. In Python, this is managed invisibly in the background by part of the interpreter called the 'garbage collector' (GC). This keeps track of all the allocated memory and periodically frees any that it's sure is not going to be used again. More-or-less, it checks that the are no references to the variable in scope (i.e. the memory used by the variables defined inside a function is available to be freed once the function has returned).
+
+You almost never need to care about the GC, although there are ways to interact with it. The only one you're likely to see is the built-in function `del()`, which explicitly deletes any references to the variable (i.e. marks it as out of scope after that point, rather than, say, at the end of the block of code that defines the variable.
+
+This has the effect of helping the GC to clear up the memory associated with the deleted variable as soon as possible, rather than at some unspecified time in the future. `del` doesn't actually free any the memory itself. If there are multiple references to the same bit of memory, `del`'ing only one of them will have no effect.
+This is sometimes useful when you're doing something that takes a huge chunk of memory on a machine that doesn't have much. For example, loading huge images in three different bands and processing each one in sequence in the same block of code. There is no point using `del` except for such cases, because the GC is usually very reliable enough in keeping the memory usage of your code down.
+
+```python
+x = range(0,20)
+print('x is:',x)
+del(x)
+print('y is:', y)
+print('x is:', y,x)
+```
+```python
+x = range(0,20)
+y = x # y and x now refer to the same value
+print("""I can be sure y and x refer to the same thing, 
+because their Python object ids are the same: 
+%d and %d.
+"""%(id(y),id(x)))
+
+del(x)
+print("y is still defined after x is deleted:")
+print(y) # y is still there, so the memory is not going to be freed yet
+```
+
+Note that `del(x)` and `x = None` are not the same thing. Setting a variable to `None` is not the same as deleting it.
+
+```python
+x = None
+id(x)
+```
+
+Further reading:
+- the `gc` module and `gc.collect()` function
 
 ## Challenge: Simple caching
