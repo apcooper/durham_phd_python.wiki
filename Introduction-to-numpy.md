@@ -1,6 +1,4 @@
-### numpy
-
-This is a package for 'numerical work':
+NumPy is a package for 'numerical work':
 ```python
 import numpy as np
 ```
