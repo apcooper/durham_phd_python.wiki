@@ -188,7 +188,7 @@ sys.path.append('/my/custom/path')
 print(sys.path)
 ```
 
-### Scope
+## Scope
 
 The value associated with a variable name at any specific point in the code depends on where that name was last defined -- in jargon, it depends on the **scope**. The 'main' (outer) block of each module/script defines a scope for that module, and any functions and classes define a new scope.
 
@@ -348,7 +348,7 @@ No such function: e
 
 **TODO**
 
-###  Memory, copies and references to variables
+##  Memory, copies and references to variables
 
 It's important to understand and manage the resources (CPU time, memory and disk space) that your programs use. Over-optimizing these can be unproductive, but not optimizing them at all can be catastrophic. We'll deal with memory first, and look at CPU and disk space later.
 
