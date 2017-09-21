@@ -4,6 +4,7 @@
 - Short introduction/background, look at tools for working with Python.
 - Make sure everyone has an environment in which they can write and run Python.
 - Introduce fundamentals of the language.
+- Introduce useful tactics and resources for figuring things out on your own.
 
 ### We'll learn how to:
 - write a basic program using the common elements of standard Python
@@ -16,11 +17,6 @@
 Teaching yourself python is easy enough once you get started -- you're expected to do most of the work on your own, using resources your find for yourself online. 
 
 The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading documentation and other people's code is (usually) helpful too.
-
-The point of these sessions is to:
-- introduce and focus on the topics most useful for your other courses
-- introduce some useful tactics and resources for figuring things out on your own
-- give the opportunity to compare notes with your colleagues (and me)
 
 Some of you may already know more about Python than we'll have time to cover. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know, and suggest improvements to the course material.
 
