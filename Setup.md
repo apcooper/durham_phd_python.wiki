@@ -26,7 +26,7 @@ Somewhat confusingly, there are two versions of Python in common, everyday use: 
 If you don't use a package that absolutely only works with Python2, it's a good idea to use Python3 for your own work. We'll use Python3 for the rest of the tutorial.
 
 You can check what version of Python you're using in a terminal:
-```
+```bash
 python --version
 ```
 
@@ -35,12 +35,12 @@ python --version
 Our first task is to be able to run Python programs. For the rest of the tutorial we'll be using Jupyter notebooks (explained below), but we'll first cover the more fundamental way to run Python.
 
 Python is an interpreted language -- you pass commands to the Python interpreter (using the `python` command) rather than using a compiler to make self-contained executable binary files. This makes Python programs very short. For example, the following is a complete and valid Python program:
-```
+```python
 print('Hello World')
 ```
 We can write this in a file `hello.py` and run it with Python: 
 
-```bash
+```
 > python hello.py
 Hello World!
 ```
