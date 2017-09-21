@@ -84,8 +84,8 @@ The fact that Python is run through an interpreter makes it natural to work with
 
 Of course, for any serious program you need to write all the commands in one or more files and run them from the command line with `python` -- you don't want to be typing 100s of lines of code at the interactive prompt. However, the REPL way of working with Python is **extremely** useful for two things:
 
-0. Developing more sophisticated codes by experimenting with different ways of doing things, one step at a time.
-0. Using python to explore data, by doing calculations and making plots interactively.
+1. Developing more sophisticated codes by experimenting with different ways of doing things, one step at a time.
+1. Using python to explore data, by doing calculations and making plots interactively.
 
 The built-in Python shell is very basic and pretty much useless for either task.
 
