@@ -132,6 +132,6 @@ Why?
 * These tools have been around forever and are available on most systems, in most places.
 * A lot of work is done in the terminal only (no graphics), often over ssh to many different machines you don't own.
 * Astronomers tend to work on small projects and Heath-Robinson solutions to problems rather than large, well-structured programs with lots of documentation.
-* Learning vim is difficult but rewarding (tutorials: 1 2).
+* Learning vim is difficult but rewarding if you spend a lot of time coding.
 
 A list of editors is given on the Home page.
