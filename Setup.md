@@ -4,7 +4,6 @@
 - The Python environment
 - Python versions
 - Writing and running simple Python scripts
-- Using the interactive interpreter 
 - Running Python with IPython and Jupyter
 
 Extra topics (we won't cover these in class):
@@ -66,8 +65,73 @@ main() // Need a 'main' function
 
 We would need to compile this and *then* run the executable. Python programs are *not* compiled.
 
-## Practical Exercises:
+The fact that Python is run through an interpreter makes it natural to work with interactively (i.e. by writing one line at a time, pressing return to evaluate that line, and looking at the result that gets printed). The built-in interactive interpreter (sometimes called the Python shell) that you get by running `python` with no file argument is the most basic version of this so-called 'REPL' (read-evaluate-print-loop) way of working with Python. It passes every line you type as a command to the Python interpreter, and then prints whatever the Python interpreter sends back as the 'result' of the command.
 
+## Practical Exercises
+
+* What happens if you type the following at the interactive python prompt?
+  * `Hello World!`
+  * `1+1`
+  * `print(1+1)`
+  * `x=1`
+  * `print(x)`
 * Figure out how to exit the interactive interpreter session you started above.
 * Check the version of Python that's running.
-* Create a file `hello.py` that contains a Python program that prints `Hello World!` (or the text of your choice). Run it from the command line (i.e. without starting the interpreter). 
+* Create a file `hello.py` that contains a Python program that prints `Hello World!` (or the text of your choice). Run it from the command line (i.e. without starting the interactive interpreter). 
+* Create a file `oneplusone.py` that prints the result of 1+1 when run from the command line.
+
+## Running Python with IPython and Jupyter
+
+Of course, for any serious program you need to write all the commands in one or more files and run them from the command line with `python` -- you don't want to be typing 100s of lines of code at the interactive prompt. However, the REPL way of working with Python is **extremely** useful for two things:
+
+0. Developing more sophisticated codes by experimenting with different ways of doing things, one step at a time.
+0. Using python to explore data, by doing calculations and making plots interactively.
+
+The built-in Python shell is very basic and pretty much useless for either task.
+
+**IPython** (interactive Python) IPython is a more advanced prompt that is the most common way of working interactive with Python.  It has many useful features, like colourful syntax highlighting, a command history, interactive help, interactive plotting, a way to inspect the state of variables in programs after they cause errors to find out what happened (debugging), and plenty of other stuff, some of which which will be covered later. There are other more fancy 'development environments' that are mostly GUI applications built on top of IPython -- see extra topics.
+
+**Juptyer notebooks** are a way of working with IPython in a 'less linear' way. There are pros and cons of using Jupyter for everyday work but it's great for interactive tutorials. Juptyer is a system that runs an IPython session hidden from the user and shows the output of that session as a non-linear set of `cells` in a web browser page. The main advantage of this over basic IPython is that it makes it easy to organize and document your interactive work so you can share it with others.
+
+## Practical Exercises
+
+* In a terminal, start `ipython` and 
+* Open the 'Getting started with Jupyter' notebook.
+
+# Extra Topics
+
+## Tools for writing (Python) code
+
+Last year we asked the incoming astro PhD students what tools they used to write code. We got 7 responses, listing  9 votes for 5 editors:
+
+```
+gedit    xxx
+Xcode    xx
+pycharm  x
+spyder   xx
+emacs    x
+```
+
+Xcode, pycharm and spyder are IDEs: they provide a more comfortable environment, interactive help/documentation and tools to manage projects, alongside an editor linked to a built in interpreter session. These can be helpful, but they aren't essential for writing Python.
+
+The 'essential' features of a good Python editor are:
+- syntax highlighting with colours
+- consistent indentation with spaces rather than tabs
+
+After that it's up to you! Use what you're comfortable with, and take time to learn how your editor can make writing code quicker and easier. If you feel it's not working after a few weeks, try something else. Now is the time to experiment!
+
+Going back to the list above, if I asked 10 'experienced' astronomers, I would expect the answer to be:
+
+```
+emacs   xxxxxx
+vim     xxx
+```
+
+Why?
+
+* These tools have been around forever and are available on most systems, in most places.
+* A lot of work is done in the terminal only (no graphics), often over ssh to many different machines you don't own.
+* Astronomers tend to work on small projects and Heath-Robinson solutions to problems rather than large, well-structured programs with lots of documentation.
+* Learning vim is difficult but rewarding (tutorials: 1 2).
+
+A list of editors is given on the Home page.
