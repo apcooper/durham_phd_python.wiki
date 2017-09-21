@@ -2,8 +2,6 @@
 - Python in a nutshell
 - The zoo of languages 
 - The ecological niche of Python
-- Approaches to programming
-- Interpreted vs. compiled languages
 
 ## Python in a nutshell
 
