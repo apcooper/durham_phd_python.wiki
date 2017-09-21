@@ -18,3 +18,5 @@ Then the serious stuff:
 * How to write conditional expressions (`if...else`)
 
 This assumes you have done some programming before and are familiar with ideas like integer and floating point representations of numbers.
+
+### CollectionsAndLoops.ipynb
