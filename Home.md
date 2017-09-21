@@ -45,7 +45,7 @@ This second part of the course introduces some Python packages for scientific co
 
 ## Resources
 
-### Tutorials / Lectures
+### Tutorials / Lecture notes
 - http://www.scipy-lectures.org/ (covers just about everything, not just scipy)
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
@@ -56,7 +56,6 @@ This second part of the course introduces some Python packages for scientific co
 - https://atom.io/
 
 ## TODO:
-- expand setup instructions to be self-supporting
-
-Links to useful python tutorials:
+- jupyter notebook instructions
+- indentation
 
