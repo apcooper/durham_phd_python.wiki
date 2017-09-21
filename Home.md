@@ -18,7 +18,7 @@ Teaching yourself python is easy enough once you get started -- you're expected 
 
 The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading documentation and other people's code is (usually) helpful too.
 
-Some of you may already know more about Python than we'll have time to cover. You're free not to attend these classes if you don't think they're useful. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know, and suggest improvements to the course material.
+Some of you may already know more about Python than we'll have time to cover. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know, and suggest improvements to the course material.
 
 ### Outline
 0. [[What is Python?|About Python]]
@@ -34,7 +34,7 @@ Some of you may already know more about Python than we'll have time to cover. Yo
 
 ## Astronomy Course
 
-This second part of the course introduces some Python packages for scientific computing and astronomy specifically.
+This second part of the course introduces some Python packages for scientific computing and astronomy specifically. We won't have time to cover this in class (we might revisit this for the Astronomy students separately).
 
 ### Outline
 0. Astropy
