@@ -50,6 +50,8 @@ There are realistic alternatives to Python plus C/Fortran, but you will be on yo
 
 There are way too many other (potentially useful!) languages to list: https://benchmarksgame.alioth.debian.org/
 
+Some of the reason for this diversity is in the 'style' of the languages, not what they are capable of doing or how fast they can do it.
+
 Here's a couple of [plots](https://insights.stackoverflow.com/trends) showing the fraction of questions on the [StackOverflow](http://stackoverflow.com) website each month that are about the languages mentioned above. First the major ones:
 
 <img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow.svg">
@@ -58,9 +60,4 @@ Then some minor ones (`numpy` is a python package for numerical computing):
 
 <img src="https://github.com/apcooper/python_postgrad_2017/blob/master/wiki/images/python_trends_stackoverflow_minor.svg">
 
-Questions on StackOverflow are an indication of how many people *use* each language, not how 'good' any of them are. Python overtook java in 2017, now the only more commonly-asked-about language is javascript.
-
-## Approaches to programming
-
-
-
+Questions on StackOverflow are an indication of how many people (in a restricted section of society) *use* each language, not how 'good' any of them are. Python overtook java in 2017, now the only more commonly-asked-about language is javascript.
