@@ -13,8 +13,8 @@ Extra topics (we won't cover these in class):
 
 ## Quick start
 
-* Open a terminal
-* Run the command `python`
+* Open a terminal.
+* Run the command `python`.
 * At the `>` prompt, type `print("Hello World!')` and press return.
 
 Yeah!
