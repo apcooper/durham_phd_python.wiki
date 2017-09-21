@@ -1,4 +1,4 @@
-## Python Introduction
+## Python crash course
 
 ### Aims
 - Short introduction/background, look at tools for working with Python.
