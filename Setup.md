@@ -16,8 +16,7 @@ Extra topics (we won't cover these in class):
 * Open a terminal.
 * Run the command `python`.
 * At the `>` prompt, type `print("Hello World!')` and press return.
-
-Yeah!
+* Feel satisfied.
 
 ## The Python environment
 
