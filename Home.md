@@ -1,5 +1,3 @@
-Welcome to the Durham (Astronomy) Python Postgrad wiki!
-
 ## Python Introduction
 
 ### Aims
