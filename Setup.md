@@ -13,8 +13,8 @@ Extra topics (we won't cover these in class):
 
 ## Quick start
 
-* Open a terminal,
-* Run the command `python`,
+* Open a terminal
+* Run the command `python`
 * At the `>` prompt, type `print("Hello World!')` and press return.
 
 Yeah!
@@ -69,6 +69,6 @@ We would need to compile this and *then* run the executable. Python programs are
 
 ## Practical Exercises:
 
-* Open a terminal, check the version of Python that's running, start the basic python interactive interpreter, print 'Hello World', then exit the interpreter (figure out how by trial and error).
-
+* Figure out how to exit the interactive interpreter session you started above.
+* Check the version of Python that's running.
 * Create a file `hello.py` that contains a Python program that prints `Hello World!` (or the text of your choice). Run it from the command line (i.e. without starting the interpreter). 
