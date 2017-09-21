@@ -5,9 +5,11 @@
 - Python versions
 - Writing and running simple Python scripts
 - Using the interactive interpreter 
+- Running Python with IPython and Jupyter
+
+Extra topics (we won't cover these in class):
 - Installing packages with pip
 - Managing Python environments with Conda
-- Running Python with IPython and Jupyter
 
 ## The Python environment
 
