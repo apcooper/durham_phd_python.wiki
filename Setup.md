@@ -11,6 +11,14 @@ Extra topics (we won't cover these in class):
 - Installing packages with pip
 - Managing Python environments with Conda
 
+## Quick start
+
+* Open a terminal,
+* Run the command `python`,
+* At the `>` prompt, type `print("Hello World!')` and press return.
+
+Yeah!
+
 ## The Python environment
 
 From a practical point of view, 'Python' is:
@@ -35,6 +43,7 @@ python --version
 Our first task is to be able to run Python programs. For the rest of the tutorial we'll be using Jupyter notebooks (explained below), but we'll first cover the more fundamental way to run Python.
 
 Python is an interpreted language -- you pass commands to the Python interpreter (using the `python` command) rather than using a compiler to make self-contained executable binary files. This makes Python programs very short. For example, the following is a complete and valid Python program:
+
 ```python
 print('Hello World')
 ```
