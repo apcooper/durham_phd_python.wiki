@@ -98,6 +98,30 @@ The built-in Python shell is very basic and pretty much useless for either task.
 * In a terminal, start `ipython` and 
 * Open the 'Getting started with Jupyter' notebook.
 
+## Where to get help on Python
+
+Python has a built-in help system that can give you some minimum information about a module, function or variable, if you already know its name. For example, anywhere you can execute python, you can use the help() function:
+
+```python
+help(str.upper)
+```
+
+In IPython (and hence in Juptyer notebooks), you can also type a `?` before or after the method name and press `RETURN`. This does much the same thing (i.e. prints the docstring of the method) but more 'interactively' (try this in a Jupyter notebook and in a terminal IPython session).
+
+```
+> ?str.upper
+```
+
+In Jupyter notebooks and possibly in IPython (depending on the version an how it's set up) you can also put the cursor at the end of the method name and press tab, which displays a pop-up window with help in it.
+
+These are the quickest ways to remind yourself how to use a method you already know about.
+
+To get more general help on how to solve a particular problem ('how do I do XYZ in Python?' or 'why does Python do X?') the [StackOverflow](http://stackoverflow.com/questions/tagged/python?sort=votes&pageSize=15) (SO) website is often very useful. SO exists specifically to share questions and answers on programming problems. Answers (and questions) can be voted on by other users, the idea being that the 'best' answer will eventually get the most votes, so you don't have to read all the 'less good' answers. Because SO is very popular with serious programmers, this usually works -- however, there are a lot of wrong answers on SO with lots of votes, so it's often necessary (and generally very informative) to read some of the comments and discussion.
+
+Some books can be worth getting out of the library, particularly for beginners in Python -- when I was learning Python I found the examples in the O'Reilly [Python Cookbook](http://shop.oreilly.com/product/0636920027072.do) quite useful, but I probably wouldn't buy a new copy. More than one astronomer has written books about Python -- [this one is aimed at data mining and machine learning](http://www.astroml.org/#textbook) and is quite good (there are copies in the library, but one is on my desk). [This one](http://shop.oreilly.com/product/0636920033424.do) (which is not by astronomers) also looks interesting.
+
+Once you have some experience, reading other people's code (e.g. on [github](https://github.com/astropy/astropy)) can be a good way to learn new things.
+
 # Extra Topics
 
 ## Tools for writing (Python) code
