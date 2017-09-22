@@ -46,6 +46,7 @@ This second part of the course introduces some Python packages for scientific co
 ## Resources
 
 ### Tutorials / Lecture notes
+- https://docs.python.org/3/tutorial/index.html
 - http://www.scipy-lectures.org/ (covers just about everything, not just scipy)
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
