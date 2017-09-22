@@ -52,7 +52,7 @@ This second part of the course introduces some Python packages for scientific co
 
 ### Editors
 
-- [Discussion of Python editors.](https://www.fullstackpython.com/development-environments.html)
+- [Discussion of Python editors](https://www.fullstackpython.com/development-environments.html)
 - https://atom.io/
 
 ## TODO:
