@@ -16,9 +16,12 @@ Then the serious stuff:
 * What the special value `None` is (this is important)
 * How boolean logic works
 * How to write conditional expressions (`if...else`)
+* How to write *while* loops.
 
 This assumes you have done some programming before and are familiar with ideas like integer and floating point representations of numbers.
 
 ### [CollectionsAndLoops.ipynb](../blob/master/CollectionsAndLoops.ipynb)
 
 Collections are extremely important. Collections are objects that group other objects together. The three most important types of collection are `list`, `tuple` and `dict`. Manipulating these three basic collections is fundamental to everyday programming in Python.
+
+Usually you want to do something to each element of a list. This involves iterating (looping) over the elements, so this notebook also shows how `for` loops work.
