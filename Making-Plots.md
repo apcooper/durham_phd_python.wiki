@@ -1,11 +1,6 @@
 ## matplotlib101.ipynb
 
-`matplotlib` can seem complicated and sometimes frustrating, for at least two reasons:
- 
- - it started life as an 'emulator' for the functionality of MatLab, so some parts of the design are not very 'Pythonic'
- - it tries to do 'everything'
-
-Some people really don't like the design of `matplotlib` and there are a number of new alternatives. This tutorial is based on `matplotlib` only because I don't use those alternatives, and because `matplotlib` is still overwhelmingly more common. 
+`matplotlib` is a comprehensive package for making plots with Python. This notebook shows the basic steps to make a plot, including figure size, axis labels, font sizes and legends.
 
 Here are some other tutorials about `matplotlib`:
 
