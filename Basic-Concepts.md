@@ -2,7 +2,7 @@ We'll work through the following notebooks:
 
 ### [BasicPythonReview.ipynb](BasicPythonReview.ipynb)
 
-[BasicPythonReview.ipynb](BasicPythonReview.ipynb)
+[BasicPythonReview.ipynb](../BasicPythonReview.ipynb)
 
 This notebook introduces the most basic features of Python.
 
