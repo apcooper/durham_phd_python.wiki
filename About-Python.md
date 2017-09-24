@@ -11,6 +11,47 @@ Wikipedia says:
 
 > Python features a **dynamic type system** and **automatic memory management** and supports multiple programming paradigms, including object-oriented, imperative, functional programming, and procedural styles. It has a **large and comprehensive standard library**.
 
+## Python code looks like this
+
+```python
+#!/usr/bin/env python3
+
+import sys
+
+def convert_f2c(S):
+    """(str): float
+
+    Converts a Fahrenheit temperature represented as a string
+    to a Celsius temperature.
+    """
+    fahrenheit = float(S)
+    celsius = (fahrenheit - 32) * 5 / 9
+    return celsius
+
+def main():
+    # If no arguments were given, print a helpful message
+    if len(sys.argv) == 1:
+        print('Usage: {} temp1 temp2 ...'.format(sys.argv[0]))
+        sys.exit(0)
+
+    # Loop over the arguments
+    for arg in sys.argv[1:]:
+        try:
+            celsius = convert_f2c(arg)
+        except ValueError:
+            print("{!r} is not a numeric value".format(arg),
+                  file=sys.stderr)
+        else:
+            print('{}\N{DEGREE SIGN}F = {:g}\N{DEGREE SIGN}C'.format(
+                    arg, round(celsius, 0)))
+
+if __name__ == '__main__':
+    main()
+```
+(from http://fiftyexamples.readthedocs.io/en/latest/intro.html)
+
+The distinctive thing about Python code is that statements are grouped into blocks (functions, classes, loops, conditional expressions etc.) using **indentation** (conventionally by 4 spaces) rather than brackets (e.g. C uses `{}`. People used to complain like mad about this, before Python became ubiquitous; no-one notices now.
+
 ## The zoo of languages
 
 Compared to Python:
