@@ -48,7 +48,7 @@ def main():
 if __name__ == '__main__':
     main()
 ```
-(from http://fiftyexamples.readthedocs.io/en/latest/intro.html)
+(from http://fiftyexamples.readthedocs.io)
 
 The distinctive thing about Python code is that statements are grouped into blocks (functions, classes, loops, conditional expressions etc.) using **indentation** (conventionally by 4 spaces) rather than brackets (e.g. C uses `{}`. People used to complain like mad about this, before Python became ubiquitous; no-one notices now.
 
