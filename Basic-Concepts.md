@@ -19,4 +19,4 @@ Then the serious stuff:
 
 This assumes you have done some programming before and are familiar with ideas like integer and floating point representations of numbers.
 
-### CollectionsAndLoops.ipynb
+### [CollectionsAndLoops.ipynb](../blob/master/CollectionsAndLoops.ipynb)
