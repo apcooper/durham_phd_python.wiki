@@ -57,7 +57,5 @@ This second part of the course introduces some Python packages for scientific co
 
 ## TODO:
 - jupyter notebook instructions
-- indentation (in what is python?)
-- while loops (in basics?)
 - pip and conda
 
