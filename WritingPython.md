@@ -1,5 +1,13 @@
 ## Code editors suitable for Python
 
+A short list of possibilities
+- [Discussion of Python editors](https://www.fullstackpython.com/development-environments.html)
+- https://atom.io/
+- https://www.jetbrains.com/pycharm/
+- [One of many discussions of using Vim for Python](https://www.fullstackpython.com/vim.html)
+
+### Background
+
 Last year we asked the incoming astro PhD students what tools they used to write code. We got 7 responses, listing  9 votes for 5 editors:
 
 ```
