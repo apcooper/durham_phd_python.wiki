@@ -8,7 +8,7 @@ First a bit more orientation:
 * Get familiar with Juptyer and practice basic maths at the Python interactive prompt.
 * See how to write comments (and be warned that this is super-important).
 * See what happens when your Python code has errors.
-* Understand the print() command a bit more.
+* Understand the `print()` command a bit more.
 
 Then the serious stuff:
 * How variables work
@@ -16,7 +16,7 @@ Then the serious stuff:
 * What the special value `None` is (this is important)
 * How boolean logic works
 * How to write conditional expressions (`if...else`)
-* How to write *while* loops.
+* How to write `while` loops.
 
 This assumes you have done some programming before and are familiar with ideas like integer and floating point representations of numbers.
 
