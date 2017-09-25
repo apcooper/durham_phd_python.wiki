@@ -1,10 +1,14 @@
 ## Code editors suitable for Python
 
-A short list of possibilities
+You can write python programs with the most basic of text editors, but syntax highlighting and the ability to replace tabs with spaces are more-or-less a minimum requirement. The most popular Unix editors are `emacs` and `vim` (both of which work in a terminal as well as being 'normal' windowed applications). 
+
+There are other possibilities if you want 'bells and whistles':
 - [Discussion of Python editors](https://www.fullstackpython.com/development-environments.html)
-- https://atom.io/
-- https://www.jetbrains.com/pycharm/
+- [Atom](https://atom.io/)
+- [PyCharm](https://www.jetbrains.com/pycharm/)
+- [Spyder](https://pythonhosted.org/spyder/)
 - [One of many discussions of using Vim for Python](https://www.fullstackpython.com/vim.html)
+
 
 ### Background
 
