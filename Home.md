@@ -51,10 +51,9 @@ This second part of the course introduces some Python packages for scientific co
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
 
-### Editors
+### Editors and code style
 
-- [Discussion of Python editors](https://www.fullstackpython.com/development-environments.html)
-- https://atom.io/
+[Tools and tips for writing Python code](WritingPython)
 
 ## TODO:
 - jupyter notebook instructions
