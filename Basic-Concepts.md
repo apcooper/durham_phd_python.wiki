@@ -1,4 +1,4 @@
-We'll work through the following notebooks:
+The following two notebooks cover the essential features of a short Python program.
 
 ### [BasicPythonReview.ipynb](../blob/master/BasicPythonReview.ipynb)
 
