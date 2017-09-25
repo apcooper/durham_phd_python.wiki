@@ -1,1 +1,1 @@
-PG Python
+[Course Outline](wiki#outline)
