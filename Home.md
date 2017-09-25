@@ -16,7 +16,7 @@
 
 Teaching yourself python is easy enough once you get started -- you're expected to do most of the work on your own, using resources your find for yourself online. 
 
-The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading documentation and other people's code is (usually) helpful too.
+The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with Python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading documentation and other people's code is (usually) helpful too.
 
 Some of you may already know more about Python than we'll have time to cover. If you still want to show up, it would be appreciated if you could spend the time productively by helping to pass on what you know, and suggest improvements to the course material.
 
