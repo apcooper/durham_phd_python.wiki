@@ -1,0 +1,35 @@
+## Code editors suitable for Python
+
+Last year we asked the incoming astro PhD students what tools they used to write code. We got 7 responses, listing  9 votes for 5 editors:
+
+```
+gedit    xxx
+Xcode    xx
+pycharm  x
+spyder   xx
+emacs    x
+```
+
+Xcode, pycharm and spyder are IDEs: they provide a more comfortable environment, interactive help/documentation and tools to manage projects, alongside an editor linked to a built in interpreter session. These can be helpful, but they aren't essential for writing Python.
+
+The 'essential' features of a good Python editor are:
+- syntax highlighting with colours
+- consistent indentation with spaces rather than tabs
+
+After that it's up to you! Use what you're comfortable with, and take time to learn how your editor can make writing code quicker and easier. If you feel it's not working after a few weeks, try something else. Now is the time to experiment!
+
+Going back to the list above, if I asked 10 'experienced' astronomers, I would expect the answer to be:
+
+```
+emacs   xxxxxx
+vim     xxx
+```
+
+Why?
+
+* These tools have been around forever and are available on most systems, in most places.
+* A lot of work is done in the terminal only (no graphics), often over ssh to many different machines you don't own.
+* Astronomers tend to work on small projects and Heath-Robinson solutions to problems rather than large, well-structured programs with lots of documentation.
+* Learning vim is difficult but rewarding if you spend a lot of time coding.
+
+A list of editors is given on the Home page.
