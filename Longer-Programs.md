@@ -1,4 +1,4 @@
-## An example program
+## An example of a longer program
 
 Here is a simple but representative example of a complete Python program that has two functions in it.
 
