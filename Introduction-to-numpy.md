@@ -5,7 +5,7 @@ NumPy is a package for 'numerical work':
 import numpy as np
 ```
 
-`numpy` is by far the most important single package for data-intensive/scientific calculations of any kind.
+`numpy` is by far the most important single Python package for data-intensive/scientific calculations of any kind.
 
 The built-in Python data types (like lists) were designed to be easy to use and to free the user from having to worry about how they were organised in memory. Python lists can hold any mix of data types and you don't have to specify how much memory they contain when you create them -- they can keep growing automatically. However, both these advantages make them extremely slow and memory-inefficient. The convenience of a Python list combining strings, numbers and other python objects (including functions) 'just works' comes at a huge cost, which you will notice if you try to do anything 'intensive' with them.
 
