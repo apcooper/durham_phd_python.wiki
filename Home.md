@@ -25,7 +25,7 @@ Some of you may already know more about Python than we'll have time to cover. If
 0. [[Basic computing skills|Basic Skills]]
 0. [[Getting started with Python|Setup]]
 0. [[Basic Python concepts|Basic Concepts]]
-0. [[Basic input and output||Basic IO]]
+0. [[Basic input and output|Basic IO]]
 0. [[Numerical computing with `numpy`|Introduction to numpy]]
 0. [[Making plots with `matplotlib`|Making Plots]]
 0. [[The structure of longer programs|Longer Programs]]
