@@ -1,1 +1,1 @@
-[Course Outline](Home#outline)
+[Back to course outline](Home#outline)
