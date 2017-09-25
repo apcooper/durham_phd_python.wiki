@@ -5,6 +5,8 @@ Sticking to certain conventions for how to format code makes it easier to share 
 The best practice guidelines for Python are called PEP8:
 https://www.python.org/dev/peps/pep-0008/
 
+Once you know what these 
+
 ## Code editors suitable for Python
 
 You can write python programs with the most basic of text editors, but syntax highlighting and the ability to replace tabs with spaces are more-or-less a minimum requirement. The most popular Unix editors are `emacs` and `vim` (both of which work in a terminal as well as being 'normal' windowed applications). 
