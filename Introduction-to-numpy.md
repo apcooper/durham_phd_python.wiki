@@ -1,3 +1,5 @@
+### [Numpy101.ipynb](../blob/masterNumpy101.ipynb)
+
 NumPy is a package for 'numerical work':
 ```python
 import numpy as np
@@ -24,9 +26,3 @@ As the same website says,
 Tip: 'vectorized' means that if you're using Python loops to operate on numpy arrays, you're probably doing it wrong.
 
 There's an official `numpy` tutorial -- it would be pointless to repeat all of that here, so you should follow that (or another `numpy` tutorial) if you're unfamiliar with `numpy`. We'll look more at how to use `numpy` for specific tasks later. For now, the following basics should be understandable with some experimentation
-
-### Other
-
-```
-np.flatnonzero(x > 10)
-```
