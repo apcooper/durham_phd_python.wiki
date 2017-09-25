@@ -1,4 +1,4 @@
-The following two notebooks cover the essential features of a short Python program.
+The following two notebooks cover the essential topics involved in writing a short Python program.
 
 ### [BasicPythonReview.ipynb](../blob/master/BasicPythonReview.ipynb)
 
