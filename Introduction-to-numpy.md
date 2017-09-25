@@ -1,4 +1,4 @@
-### [Numpy101.ipynb](../blob/masterNumpy101.ipynb)
+### [Numpy101.ipynb](../blob/master/Numpy101.ipynb)
 
 NumPy is a package for 'numerical work':
 ```python
