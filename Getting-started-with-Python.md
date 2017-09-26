@@ -107,13 +107,13 @@ Python has a built-in help system that can give you some minimum information abo
 help(str.upper)
 ```
 
-In IPython (and hence in Juptyer notebooks), you can also type a `?` before or after the method name and press `RETURN`. This does much the same thing (i.e. prints the docstring of the method) but more 'interactively' (try this in a Jupyter notebook and in a terminal IPython session).
+In IPython (and hence in Juptyer notebooks), you can also type a `?` before or after the method name and press `RETURN`. This does much the same thing (i.e. prints the docstring of the method -- we'll explain more about that later in the tutorial) but more 'interactively' (try this in a Jupyter notebook and in a terminal IPython session).
 
 ```
 > ?str.upper
 ```
 
-In Jupyter notebooks and possibly in IPython (depending on the version an how it's set up) you can also put the cursor at the end of the method name and press `SHIFT+TAB` (or just `TAB` for IPython). This pops up a window with help in it. You can click the buttons in the top right of the widow to read the full docstring.
+In Jupyter notebooks and possibly in IPython (depending on the version an how it's set up) you can also put the cursor at the end of the method name and press `SHIFT+TAB` (or just `TAB` for IPython). This pops up a floating window with help in it. You can click the buttons in the top right of that widow to read more.
 
 These are the quickest ways to remind yourself how to use a method you already know about. There is also a command-line tool call pydoc that is installed with Python:
 
