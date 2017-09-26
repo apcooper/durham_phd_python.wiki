@@ -30,7 +30,6 @@ Some of you may already know more about Python than we'll have time to cover. If
 0. [[Making plots with `matplotlib`|Making Plots]]
 0. [[The structure of longer programs (including classes/objects)|Longer Programs]]
 0. [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
-0. [[Bonus: tips for managing your code (not python-specific)|ManagingCode]]
 
 ## Astronomy Course
 
@@ -42,6 +41,7 @@ This second part of the course introduces some Python packages for scientific co
 0. Python on (Durham) clusters
 0. Distributed computing with Dask
 0. [[Other packages worth investigating|Other Packages Worth Investigating]]
+0. [[Managing your code (not astronomy or Python-specific)|ManagingCode]]
 
 ## Resources
 
