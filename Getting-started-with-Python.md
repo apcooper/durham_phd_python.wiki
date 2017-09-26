@@ -1,5 +1,3 @@
-# Getting started with Python
-
 ## Outline
 - The Python environment
 - Python versions
