@@ -34,7 +34,7 @@ Some of you may already know more about Python than we'll have time to cover. If
 
 ## Astronomy Course
 
-This second part of the course introduces some Python packages for scientific computing and astronomy specifically. We won't have time to cover this in class (we might revisit this for the Astronomy students separately).
+This second part of the course introduces some Python packages for scientific computing and astronomy specifically. We'll look at this in a third session aimed at the Astronomy students, which will be open to everyone and an opportunity to ask general Python questions.
 
 ### Outline
 0. Astropy
