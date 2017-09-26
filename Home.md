@@ -1,4 +1,4 @@
-## Python crash course
+## Durham CDT/Astro PhD Python crash course
 
 ### Aims
 - Short introduction/background, look at tools for working with Python.
