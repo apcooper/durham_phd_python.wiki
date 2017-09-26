@@ -9,8 +9,8 @@
 ### We'll learn how to:
 - write a basic program using the common elements of standard Python
 - manipulate files and directories
-- generate simple random data, read/write a file and make a plot like this: *(insert plot here)*
 - understand the structure of more complex Python programs, including classes and objects
+- generate simple random data, read/write a file and make a plot like this: *(insert plot here)*
 
 ### Philosophy 
 
