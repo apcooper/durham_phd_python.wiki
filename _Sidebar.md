@@ -2,7 +2,7 @@
 * Course outline
    * [[What is Python?|About Python]]
    * [[Basic computing skills|Basic Skills]]
-   * [[Getting started with Python|Getting started with Python]]
+   * [[Getting started|Getting started with Python]]
    * [[Basic Python concepts|Basic Concepts]]
    * [[Basic input and output|Basic IO]]
    * [[Structure of longer programs|Longer Programs]]
