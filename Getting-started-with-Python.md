@@ -3,6 +3,8 @@
 - Python versions
 - Writing and running simple Python scripts
 - Running Python with IPython and Jupyter
+- How to use the interactive help system
+- Where else to get help
 
 Extra topics (we won't cover these in class):
 - Installing packages with pip
