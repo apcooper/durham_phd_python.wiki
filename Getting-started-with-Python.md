@@ -7,6 +7,7 @@
 Extra topics (we won't cover these in class):
 - Installing packages with pip
 - Managing Python environments with Conda
+- Tools for editing Python code
 
 ## Quick start
 
