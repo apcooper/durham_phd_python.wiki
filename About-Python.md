@@ -1,5 +1,6 @@
 ## Outline
 - Python in a nutshell
+- An example Python program
 - The zoo of languages 
 - The ecological niche of Python
 
