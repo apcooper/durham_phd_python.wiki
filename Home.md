@@ -1,5 +1,5 @@
 ## Durham CDT/Astro PhD Python crash course
-Organizer: Dr. Andrew Cooper, ICC (OCW 226) *a.p. cooper at durham.ac.uk*
+Organizer: Dr. Andrew Cooper, ICC (OCW 226) `a.p.cooper` at `durham.ac.uk`
 
 ### Aims
 - Short introduction/background, look at tools for working with Python.
