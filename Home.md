@@ -23,7 +23,7 @@ Some of you may already know more about Python than we'll have time to cover. If
 ### Outline
 0. [[What is Python?|About Python]]
 0. [[Basic computing skills|Basic Skills]]
-0. [[Getting started with Python|Setup]]
+0. [[Getting started with Python|Getting started with Python]]
 0. [[Basic Python concepts|Basic Concepts]]
 0. [[Basic input and output|Basic IO]]
 0. [[Numerical computing with `numpy`|Introduction to numpy]]
