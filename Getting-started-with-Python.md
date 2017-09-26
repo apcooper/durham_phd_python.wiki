@@ -113,7 +113,7 @@ In IPython (and hence in Juptyer notebooks), you can also type a `?` before or a
 > ?str.upper
 ```
 
-In Jupyter notebooks and possibly in IPython (depending on the version an how it's set up) you can also put the cursor at the end of the method name and press tab, which displays a pop-up window with help in it.
+In Jupyter notebooks and possibly in IPython (depending on the version an how it's set up) you can also put the cursor at the end of the method name and press `SHIFT+TAB` (or just `TAB` for IPython). This pops up a window with help in it. You can click the buttons in the top right of the widow to read the full docstring.
 
 These are the quickest ways to remind yourself how to use a method you already know about. There is also a command-line tool call pydoc that is installed with Python:
 
