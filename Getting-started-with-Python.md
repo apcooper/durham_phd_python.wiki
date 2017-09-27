@@ -96,8 +96,8 @@ The built-in Python shell is very basic and pretty much useless for either task.
 
 ## Practical Exercises
 
-* In a terminal, start `ipython` and 
-* Open the 'Getting started with Jupyter' notebook.
+* In a terminal, start `ipython`
+* Open the 'Getting started' Jupyter notebook.
 
 ## Where to get help on Python
 
