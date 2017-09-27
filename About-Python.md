@@ -66,7 +66,7 @@ These are only 3 of a gazillion programming languages.
 
 There are always realistic alternatives, but:
 
-- If you want a job in astronomy, you *should* learn Python. The more you know the better for your careeer, but you will get by with basic knowledge. 
+- If you want a job in astronomy, you *should* learn Python. The more you know the better for your career, but you will get by with basic knowledge. 
 - If you want a job in industrial Data Science you almost certainly *must* learn Python, and *should* be proactive about constantly improving your skills. You also need a sound working knowledge of other major languages.
 
 ## The ecological niche of Python
