@@ -37,7 +37,7 @@ You can check what version of Python you're using in a terminal:
 python --version
 ```
 
-### Writing and running simple Python scripts
+## Writing and running simple Python scripts
 
 Our first task is to be able to run Python programs. For the rest of the tutorial we'll be using Jupyter notebooks (explained below), but we'll first cover the more fundamental way to run Python.
 
