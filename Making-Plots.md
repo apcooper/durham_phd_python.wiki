@@ -8,4 +8,4 @@ Here are some other tutorials about `matplotlib`:
 
 It's also worth looking at the gallery of examples [here](http://matplotlib.org/gallery.html).
 
-Frustratingly there are some small differences between making plots in a jupyter notebook, making them in an ipython terminal, and making them in by running python code from a file. Experiment with all three and watch out below. More about plots in Jupyter notebooks [here](http://nbviewer.jupyter.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%203%20-%20Plotting%20with%20Matplotlib.ipynb).
+Frustratingly there are some small differences between making plots in a Jupyter notebook, making them in an IPython terminal, and making them in by running Python code from a file. Experiment with all three and watch out below. More about plots in Jupyter notebooks [here](http://nbviewer.jupyter.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%203%20-%20Plotting%20with%20Matplotlib.ipynb).
