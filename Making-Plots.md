@@ -1,4 +1,4 @@
-## matplotlib101.ipynb
+## [matplotlib101.ipynb](../../blob/master/matplotlib101.ipynb)
 
 `matplotlib` is a comprehensive package for making plots with Python. This notebook shows the basic steps to make a plot, including figure size, axis labels, font sizes and legends.
 
