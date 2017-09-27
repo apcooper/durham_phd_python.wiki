@@ -4,7 +4,7 @@
 - Writing and running simple Python scripts
 - Running Python with IPython and Jupyter
 - How to use the interactive help system
-- Where else to get help
+- Where else to get helpad
 
 Extra topics (we won't cover these in class):
 - Installing packages with pip
@@ -90,7 +90,7 @@ Of course, for any serious program you need to write all the commands in one or 
 
 The built-in Python shell is very basic and pretty much useless for either task.
 
-**IPython** (interactive Python) IPython is a more advanced prompt that is the most common way of working interactive with Python.  It has many useful features, like colourful syntax highlighting, a command history, interactive help, interactive plotting, a way to inspect the state of variables in programs after they cause errors to find out what happened (debugging), and plenty of other stuff, some of which which will be covered later. There are other more fancy 'development environments' that are mostly GUI applications built on top of IPython -- see extra topics.
+**IPython** (interactive Python) is a more advanced interactive prompt. It is the most common way of working interactively with Python.  It has many useful features, like colourful syntax highlighting, a command history, interactive help, interactive plotting, a way to inspect the state of variables in programs after they cause errors to find out what happened (debugging), and plenty of other stuff, some of which which will be covered later. There are other more fancy 'development environments' that are mostly GUI applications built on top of IPython -- see extra topics.
 
 **Juptyer notebooks** are a way of working with IPython in a 'less linear' way. There are pros and cons of using Jupyter for everyday work but it's great for interactive tutorials. Juptyer is a system that runs an IPython session hidden from the user and shows the output of that session as a non-linear set of `cells` in a web browser page. The main advantage of this over basic IPython is that it makes it easy to organize and document your interactive work so you can share it with others.
 
