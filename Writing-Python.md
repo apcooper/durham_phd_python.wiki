@@ -14,6 +14,7 @@ You can write python programs with the most basic of text editors, but syntax hi
 There are other possibilities if you want 'bells and whistles':
 - [Discussion of Python editors](https://www.fullstackpython.com/development-environments.html)
 - [Atom](https://atom.io/)
+- [SublimeText](http://www.sublimetext.com/)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - [Spyder](https://pythonhosted.org/spyder/)
 - [One of many discussions of using Vim for Python](https://www.fullstackpython.com/vim.html)
