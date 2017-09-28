@@ -9,60 +9,6 @@ This notebook covers:
 
 Classes can be confusing if you haven't met object-oriented programming before. Fortunately one of the great things about Python is that it lets you solve problems in the way you find least confusing. Sometimes this will involve classes, but only if that approach suits the problem and you. Python doesn't force you to understand the mechanics or the philosophy of defining your own classes to write sophisticated programs. 
 
-## An example of a longer program
-
-Here is a simple but representative example of a complete Python program that has two functions in it.
-
-```python
-# Import modulesp
-import sys
-import math
-
-# Import specific functions from modules
-from __future__ import division
-from os import getcwd
-
-# Define some 'global' variables
-Y = 10.0
-Z = 'The letter Z'
-
-def complicated_function(x,y):
-    """Does something complicated with x and y.
-
-    In this case something complicated is computing the natural log of the
-    following function:
-        (x+y)*(Y/100)    
-    Also prints the current working directory, for no good reason.
- 
-    Args:
-        x (float): a number (to do something complicated with).
-        y (float): also a number involved in the complicated calculation.
-
-    Returns:
-        float: the complicated answer.
-    """
-    print('The current directory is {0}'.format(getcwd()))
-
-    # The complicated thing
-    Z = 100.0
-    r = math.log((x+y)*Y/Z)
-    return r
-
-def what_is_z():
-    return Z
-```
-
-Run these lines in ipython, then call the functions in the following order. What do you expect the result of the second call to `what_is_z()` to be?
-```
-what_is_z()
-complicated_function(1,2)
-what_is_z()
-```
-
-Important things:
-- complex programs are built by combining modules using `import` statements.
-- the same names (`Z` in this example) can be assigned to different variables in different places.
-
 ##  Modules, packages and namespaces
 
 Modules are sets of variables, classes and functions that can be included in other Python scripts with the import statement. Packages are collections of related modules. We've already seen several examples, like os, sys and math, which are part of the Python standard library.
