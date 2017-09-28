@@ -60,4 +60,5 @@ This second part of the course introduces some Python packages for scientific co
 
 ## TODO:
 - jupyter notebook instructions
+- challenges (experts can work on these directly)
 - bookmarks
