@@ -1,3 +1,14 @@
+This notebook covers:
+
+* The elements of structure in Python: classes, objects, methods, functions
+* A realistic example of a complete program
+* Defining functions (including the idea of variable scope, nested functions, lambdas and recursion)
+* Defining classes
+* Modules and namespaces
+* Command line arguments
+
+Classes can be confusing if you haven't met object-oriented programming before. Fortunately one of the great things about Python is that it lets you solve problems in the way you find least confusing. Sometimes this will involve classes, but only if that approach suits the problem and you. Python doesn't force you to understand the mechanics or the philosophy of defining your own classes to write sophisticated programs. 
+
 ## An example of a longer program
 
 Here is a simple but representative example of a complete Python program that has two functions in it.
