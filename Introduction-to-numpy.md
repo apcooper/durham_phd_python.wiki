@@ -1,5 +1,9 @@
 ### [Numpy101.ipynb](../blob/master/Numpy101.ipynb)
 
+### [Numpy102.ipynb](../blob/master/Numpy102.ipynb)
+
+### Background
+
 NumPy is a package for 'numerical work':
 ```python
 import numpy as np
