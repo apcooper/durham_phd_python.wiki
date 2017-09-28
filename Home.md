@@ -42,7 +42,6 @@ This second part of the course introduces some Python packages for scientific co
 0. Python on (Durham) clusters
 0. Distributed computing with Dask
 0. [[Other packages worth investigating|Other Packages Worth Investigating]]
-0. [[Managing your code (not astronomy or Python-specific)|ManagingCode]]
 
 ## Supplementary info
 
