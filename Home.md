@@ -56,6 +56,7 @@ This second part of the course introduces some Python packages for scientific co
 ### Editors and code style
 
 [[Tools and tips for writing Python code|Writing Python]]
+[[Managing Python Packages|Managing Python Packages]]
 
 ## TODO:
 - jupyter notebook instructions
