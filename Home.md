@@ -44,6 +44,11 @@ This second part of the course introduces some Python packages for scientific co
 0. [[Other packages worth investigating|Other Packages Worth Investigating]]
 0. [[Managing your code (not astronomy or Python-specific)|ManagingCode]]
 
+## Supplementary info
+
+- [[Tools and tips for writing Python code|Writing Python]]
+- [[Managing Python Packages|Managing Python Packages]]
+
 ## Resources
 
 ### Tutorials / Lecture notes
@@ -52,11 +57,6 @@ This second part of the course introduces some Python packages for scientific co
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
 - http://introtopython.org/
-
-### Editors and code style
-
-- [[Tools and tips for writing Python code|Writing Python]]
-- [[Managing Python Packages|Managing Python Packages]]
 
 ## TODO:
 - jupyter notebook instructions
