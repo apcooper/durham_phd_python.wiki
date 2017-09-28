@@ -37,11 +37,11 @@ Some of you may already know more about Python than we'll have time to cover. If
 This second part of the course introduces some Python packages for scientific computing and astronomy specifically. We'll look at this in a third session aimed at the Astronomy students, which will be open to everyone and an opportunity to ask general Python questions.
 
 ### Outline
-0. Astropy
-0. Large files with HDF5
-0. Python on (Durham) clusters
-0. Distributed computing with Dask
-0. [[Other packages worth investigating|Other Packages Worth Investigating]]
+1. Astropy
+1. Large files with HDF5
+1. Python on (Durham) clusters
+1. Distributed computing with Dask
+1. [[Other packages worth investigating|Other Packages Worth Investigating]]
 
 ## Supplementary info
 
