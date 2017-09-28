@@ -2,6 +2,19 @@
 
 ### [Numpy102.ipynb](../blob/master/Numpy102.ipynb)
 
+Building on Numpy101, this notebook introduces more things that, based on my experience, you will end up using all the time. There is a huge amount of stuff in `numpy` and this only scratches the surface.
+
+- Differences between copies of arrays and references to arrays
+- Sorting arrays
+- Concatenating, stacking and splitting arrays
+- Creating arrays with `repeat`, `reshape`
+- Record arrays (recarrays)
+- Logical masks and crazy floating point values (`nan` and `inf`)
+- `numpy.where` with 2d arrays
+- Finding unique values
+- Testing if values from one array are in another array, using in1d
+- Finding locations of specific values in arrays
+
 ### Background
 
 NumPy is a package for 'numerical work':
