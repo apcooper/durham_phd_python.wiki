@@ -59,5 +59,7 @@ This second part of the course introduces some Python packages for scientific co
 
 ## TODO:
 - jupyter notebook instructions
-- challenges (experts can work on these directly)
+- add pictures of plots
+- describe challenges (experts can work on these directly)
 - bookmarks
+- sort out kernels and output in all notebooks
