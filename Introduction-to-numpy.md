@@ -1,5 +1,13 @@
 ### [Numpy101.ipynb](../blob/master/Numpy101.ipynb)
 
+This notebook covers:
+- why the `numpy` package and its `array` object are very important
+- creating arrays filled with specific values or random numbers
+- extracting subsections of arrays with indexing and slicing operations
+- finding specific values in arrays using `where`
+- reading and writing arrays from disk
+- using a handy function from `numpy` to read CSV tables into arrays
+
 ### [Numpy102.ipynb](../blob/master/Numpy102.ipynb)
 
 Building on Numpy101, this notebook introduces more things that, based on my experience, you will end up using all the time. There is a huge amount of stuff in `numpy` and this only scratches the surface.
