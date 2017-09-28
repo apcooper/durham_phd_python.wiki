@@ -14,4 +14,5 @@ This notebook covers:
 
 * Modules and namespaces
 * `import` statements and `PYTHONPATH`
+* Organizing your code by making your own modules and packages
 * Command line arguments
