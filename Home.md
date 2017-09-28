@@ -60,5 +60,4 @@ This second part of the course introduces some Python packages for scientific co
 
 ## TODO:
 - jupyter notebook instructions
-- pip and conda
 - bookmarks
