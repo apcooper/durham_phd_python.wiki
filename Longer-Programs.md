@@ -13,4 +13,5 @@ Classes can be confusing if you haven't met object-oriented programming before. 
 This notebook covers:
 
 * Modules and namespaces
+* `import` statements and `PYTHONPATH`
 * Command line arguments
