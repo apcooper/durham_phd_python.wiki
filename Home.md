@@ -36,6 +36,15 @@ The only reliable way to improve is through trial and error -- if you have a job
 
 Some of you may already know more about Python than we'll have time to cover. If this is the case, you're free to not attend the class, or spend your time productively by passing on your experience and suggesting improvements to the course material.
 
+### Challenges
+
+These are a couple of exercises to help you calibrate your Python abilities. If you complete these without difficulty then you're probably not going to struggle with the coding required for your other courses. They are not super difficult and they don't require anything that isn't covered in the tutorial, but they aren't intended to be easy for beginners either.
+
+* [[Challenge 1]]: making a 2D image with `numpy` and `matplotlib`
+* [[Challenge 2]]: matching very long lists of integers
+
+These are not homework problems. There should be plenty of opportunity to practise Python in your other courses and your own research. 
+
 ## Astronomy Course
 
 This second part of the course introduces some Python packages for scientific computing and astronomy specifically. We'll look at this in a third session aimed at the Astronomy students, which will be open to everyone and an opportunity to ask general Python questions.
