@@ -11,7 +11,9 @@ Organizer: Dr. Andrew Cooper, ICC (OCW 226) `a.p.cooper` at `durham.ac.uk`
 - write a basic program using the common elements of standard Python
 - manipulate files and directories
 - understand the structure of more complex Python programs, including classes and objects
-- generate simple random data, read/write a file and make a plot like this: *(insert plot here)*
+- generate simple random data, read/write a file and make a plot like this: 
+
+[[https://github.com/apcooper/durham_phd_python/blob/master/data/example_scatter_plot.png|alt=Plot Example]]
 
 ### Philosophy 
 
