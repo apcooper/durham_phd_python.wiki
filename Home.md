@@ -7,6 +7,17 @@ Organizer: Dr. Andrew Cooper, ICC (OCW 226) `a.p.cooper` at `durham.ac.uk`
 - Introduce fundamentals of the language.
 - Introduce useful tactics and resources for figuring things out on your own.
 
+### Outline
+0. [[What is Python?|About Python]]
+0. [[Basic computing skills|Basic Skills]]
+0. [[Getting started with Python|Getting started with Python]]
+0. [[Basic Python concepts|Basic Concepts]]
+0. [[Basic input and output|Basic IO]]
+0. [[The structure of longer programs (including classes/objects)|Longer Programs]]
+0. [[Intro to intensive numerical computing with `numpy`|Introduction to numpy]]
+0. [[Making plots with `matplotlib`|Making Plots]]
+0. [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
+
 ### We'll learn how to:
 - write a basic program using the common elements of standard Python
 - manipulate files and directories
@@ -24,17 +35,6 @@ Teaching yourself python is easy enough once you get started -- you're expected 
 The only reliable way to improve is through trial and error -- if you have a job to do, try to do it with Python. If you have time, try to figure out a fast, short and elegant solution rather than using brute force. Reading books about Python is good for inspiration once you're familiar with the basics. Reading documentation and other people's code is (usually) helpful too.
 
 Some of you may already know more about Python than we'll have time to cover. If this is the case, you're free to not attend the class, or spend your time productively by passing on your experience and suggesting improvements to the course material.
-
-### Outline
-0. [[What is Python?|About Python]]
-0. [[Basic computing skills|Basic Skills]]
-0. [[Getting started with Python|Getting started with Python]]
-0. [[Basic Python concepts|Basic Concepts]]
-0. [[Basic input and output|Basic IO]]
-0. [[The structure of longer programs (including classes/objects)|Longer Programs]]
-0. [[Intro to intensive numerical computing with `numpy`|Introduction to numpy]]
-0. [[Making plots with `matplotlib`|Making Plots]]
-0. [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
 
 ## Astronomy Course
 
