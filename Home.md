@@ -13,7 +13,9 @@ Organizer: Dr. Andrew Cooper, ICC (OCW 226) `a.p.cooper` at `durham.ac.uk`
 - understand the structure of more complex Python programs, including classes and objects
 - generate simple random data, read/write a file and make a plot like this: 
 
-[[https://github.com/apcooper/durham_phd_python/blob/master/data/example_scatter_plot.png|alt=Plot Example]]
+<img src="https://github.com/apcooper/durham_phd_python/blob/master/data/example_scatter_plot.png">
+<img src="https://github.com/apcooper/durham_phd_python/blob/master/data/w2challenge_dotplot_0.png">
+<img src="https://github.com/apcooper/durham_phd_python/blob/master/data/challenge.png width=50px>
 
 ### Philosophy 
 
