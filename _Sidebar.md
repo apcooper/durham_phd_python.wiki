@@ -9,3 +9,6 @@
    * [[Intro to `numpy`|Introduction to numpy]]
    * [[Making plots|Making Plots]]
    * [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
+* Challenges
+   * [[Challenge 1]]
+   * [[Challenge 2]]
