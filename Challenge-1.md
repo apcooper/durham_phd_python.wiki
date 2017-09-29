@@ -17,12 +17,13 @@ The distribution of counts for each source is described by a Gaussian kernel aro
 
 As well as these 'star' images, the image should have a background of Poisson noise with a mean of 10 counts/pixel.
 
-**Challenge:** Write a program, `ccd.py`, that reads this table from the file `challenge_data.txt`, reports the total counts across the whole CCD and maximum count in a single pixel, and produces the following image of the CCD with the four stars on it, in `.png` format. **Note the the colour scale is showing the logarithm (base 10) of the counts.**
+**Challenge:** Write a program, `ccd.py`, that reads this table from the file `challenge_data.txt`, reports the total counts across the whole CCD and maximum count in a single pixel, and produces the following image of the CCD with the four stars on it, in `.png` format. The result should be *as close as possible* to the following. **Note the the colour scale is showing the logarithm (base 10) of the counts.**
 
 ```bash
 > python ccd.py challenge_data.txt
 ```
-[!https://github.com/apcooper/durham_phd_python/blob/master/data/challenge.png]
+
+![Challenge Image](https://github.com/apcooper/durham_phd_python/blob/master/data/challenge.png)
 
 ```
 Total counts:  6.311420e+05
