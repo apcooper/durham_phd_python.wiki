@@ -1,4 +1,4 @@
-* [[Home|Contents Page]]
+* [[Contents Page|Home]]
 * Course outline
    * [[What is Python?|About Python]]
    * [[Basic computing skills|Basic Skills]]
