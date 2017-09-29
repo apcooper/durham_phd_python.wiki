@@ -22,6 +22,7 @@ As well as these 'star' images, the image should have a background of Poisson no
 ```bash
 > python ccd.py challenge_data.txt
 ```
+[!https://github.com/apcooper/durham_phd_python/blob/master/data/challenge.png]
 
 ```
 Total counts:  6.311420e+05
