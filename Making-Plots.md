@@ -18,3 +18,6 @@ This notebook introduces a few more common techniques that are useful for making
 - Legends
 - Grids of plots
 - Filling between lines
+- Error bars
+- Shapes (patches)
+- Text
