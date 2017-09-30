@@ -10,5 +10,6 @@
    * [[Making plots|Making Plots]]
    * [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
 * Challenges
+   * [[Notebook Exercise Solutions]]
    * [[Challenge 1]]
    * [[Challenge 2]]
