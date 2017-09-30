@@ -40,6 +40,7 @@ Some of you may already know more about Python than we'll have time to cover. If
 
 These are a couple of exercises to help you calibrate your Python abilities. If you complete these without difficulty then you're probably not going to struggle with the coding required for your other courses. They are not super difficult and they don't require anything that isn't covered in the tutorial, but they aren't intended to be easy for beginners either.
 
+* [[Notebook Exercise Solutions]]
 * [[Challenge 1]]: making a 2D image with `numpy` and `matplotlib`
 * [[Challenge 2]]: matching very long lists of integers
 
