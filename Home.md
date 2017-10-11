@@ -76,6 +76,9 @@ This second part of the course introduces some Python packages for scientific co
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
 - http://introtopython.org/
+- http://www.labri.fr/perso/nrougier/teaching/numpy.100/
+- http://www.astro.umd.edu/~msk/computing/python/
+- https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks
 
 ### Books
 - https://press.princeton.edu/titles/10159.html
