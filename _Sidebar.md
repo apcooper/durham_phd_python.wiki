@@ -6,7 +6,7 @@
    * [[Basic Python concepts|Basic Concepts]]
    * [[Basic input and output|Basic IO]]
    * [[Structure of longer programs|Longer Programs]]
-   * [[Intro to `numpy`|Introduction to numpy]]
+   * [[Intro to numpy|Introduction to numpy]]
    * [[Making plots|Making Plots]]
    * [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
 * Challenges
