@@ -45,6 +45,8 @@ Here are a couple of exercises to help you calibrate your Python abilities. Expe
 
 These are not homework problems. There will be plenty of opportunity to practise Python in your other courses and your own research. 
 
+### Excercises
+
 There are some mini-exercises in the tutorial notebooks. The page below gives example solutions -- it's better to try to solve the problem yourself for at least a day or so before looking at these solutions. Some of these won't be posted until after the tutorials.
 
 * [[Notebook Exercise Solutions]]
