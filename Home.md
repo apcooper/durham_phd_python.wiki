@@ -38,13 +38,13 @@ Some of you may already know more about Python than we'll have time to cover. If
 
 ### Challenges
 
-These are a couple of exercises to help you calibrate your Python abilities. If you complete these without difficulty then you're probably not going to struggle with the coding required for your other courses. They are not super difficult and they don't require anything that isn't covered in the tutorial, but they aren't intended to be easy for beginners either.
+Here are a couple of exercises to help you calibrate your Python abilities. Experts can jump to these directly. If you complete these without difficulty then you're probably not going to struggle with the coding required for your other courses. They are not super difficult and they don't require anything that isn't covered in the tutorial, but they aren't intended to be easy for beginners either. For simpler step-by-step exercises, see the Google Python course link below.
 
 * [[Notebook Exercise Solutions]]
 * [[Challenge 1]]: making a 2D image with `numpy` and `matplotlib`
 * [[Challenge 2]]: matching very long lists of integers
 
-These are not homework problems. There should be plenty of opportunity to practise Python in your other courses and your own research. 
+These are not homework problems. There will be plenty of opportunity to practise Python in your other courses and your own research. 
 
 ## Astronomy Course
 
@@ -67,13 +67,10 @@ This second part of the course introduces some Python packages for scientific co
 ### Tutorials / Lecture notes
 - https://docs.python.org/3/tutorial/index.html
 - http://www.scipy-lectures.org/ (covers just about everything, not just scipy)
+- https://developers.google.com/edu/python/ (also has some exercises)
 - https://lectures.quantecon.org/py/index.html
 - http://python101.pythonlibrary.org/index.html
 - http://introtopython.org/
 
 ## TODO:
-- jupyter notebook instructions
-- add pictures of plots
 - describe challenges (experts can work on these directly)
-- bookmarks
-- sort out kernels and output in all notebooks
