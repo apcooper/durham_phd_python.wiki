@@ -1,4 +1,5 @@
 - ArangoDB 
-- MongoDB
 - [AstroML](http://www.astroml.org/)
+- MongoDB
+- Pandas
 - SciKits (especially learn and image)
