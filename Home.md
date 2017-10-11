@@ -72,5 +72,3 @@ This second part of the course introduces some Python packages for scientific co
 - http://python101.pythonlibrary.org/index.html
 - http://introtopython.org/
 
-## TODO:
-- describe challenges (experts can work on these directly)
