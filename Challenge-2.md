@@ -4,6 +4,6 @@ At the end of the Numpy102 notebook, I introduced the `searchsorted` function to
 
 Demonstrate that your function works to match values (and detect non-matches) in an array `B` of size 100000 (you'll need to generate a unique array of 100000 integers to do that test).
 
-Use the `time` (or `%timeit`) functions to compare the performance of your `match` to a loop using `np.where` to match each item, for different combinations of `A` and `B` sizes.
+Use the `time` functions (or `%timeit`, and/or profiling functions) to compare the performance of your `match` to a loop using `np.where` (or, equivalently, `np.flatnonzero`) to match each item, for different combinations of sizes for `A` and `B` size. Make a plot to show these results.
 
-This is not an easy challenge, but the pay-off is that sooner or later you will probably need a routine like this (especially if you work with large N-body simulations!). Right now I don't know of a suitable package from anyone else (there may be one, so let me know if you find it).
+This is not an easy challenge, but the pay-off is that, sooner or later, you will probably need a routine like this (especially if you work with large N-body simulations!). Right now I don't know of a suitable package from anyone else (there may be one, so let me know if you find it).
