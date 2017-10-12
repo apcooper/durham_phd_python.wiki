@@ -69,7 +69,7 @@ There are always realistic alternatives, but:
 - If you want a job in astronomy, you *should* learn Python. The more you know the better for your career, but you will get by with basic knowledge. 
 - If you want a job in industrial Data Science you almost certainly *must* learn Python, and *should* be proactive about constantly improving your skills. You also need a sound working knowledge of other major languages.
 
-## The ecological niche of Python
+## What is Python good at?
 
 Python is popular with scientists in large part because:
 
@@ -77,7 +77,7 @@ Python is popular with scientists in large part because:
 * They don't like reinventing the wheel.
 * They're inherently conservative. 
 * They work on multiple things at once, and prefer to use the minimum number of tools.
-* They like to re-use code (even if they don't understand or trust it all the time).
+* They like to re-use code (with due caution about how much they understand or trust it).
 * They like that fact that Python can inter-operate with C and Fortran in a reasonably straightforward way.
 
 This leads to a feedback loop -- the more scientists that use a language, the richer the ecosystem of scientific packages, which encourages more scientists and raises the barrier to using a different language.
