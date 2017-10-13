@@ -4,6 +4,8 @@ At the end of the Numpy102 notebook, I introduced the `searchsorted` function to
 
 Demonstrate that your function works to match values (and detect non-matches) in an array `B` of size 100000 (you'll need to generate a unique array of 100000 integers to do that test).
 
+Beware that the machine you're running on has a **finite amount of memory** and using very big arrays might crash your program (or in the worst case, the whole machine). In particular, please don't try **huge** arrays (say > 10^7 elements) on our local JupyterHub server!
+
 Write one or more test functions to demonstrate that your matching function works correctly. 
 
 Use the `time` functions (or `%timeit`, and/or profiling functions) to compare the performance of your `match` to a loop using `np.where` (or, equivalently, `np.flatnonzero`) to match each item, for different combinations of sizes for `A` and `B` size. Make a plot to show these results.
