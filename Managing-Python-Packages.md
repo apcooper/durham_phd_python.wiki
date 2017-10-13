@@ -1,4 +1,4 @@
-*Bottom line: I recommend using `conda` to install packages if you can, but `pip` usually gets the job done*
+*Bottom line: If in doubt use `pip` to install packages, but I recommend learning how to use `conda`*
 
 `pip` is a tool that install additional Python packages from an online repository into a standard location on your system. Once you've installed a package with `pip` you can `import` it in your own code.
 
