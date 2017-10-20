@@ -13,3 +13,5 @@
    * [[Challenge 1]]
    * [[Challenge 2]]
    * [[Notebook Exercise Solutions]]
+* Extra material
+   * [[Writing Python]]
