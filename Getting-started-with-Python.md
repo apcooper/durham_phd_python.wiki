@@ -131,4 +131,4 @@ Once you have some experience, reading other people's code (e.g. on [github](htt
 
 # Extra Topics
 
-[Tools and tips for editing Python code](WritingPython)
+[[Tools and tips for editing Python code|Writing Python]]
