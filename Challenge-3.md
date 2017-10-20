@@ -2,6 +2,7 @@
 
 The following code writes a file in which each line is supposed to be valid Python code. Run it in a Jupyter notebook cell (or elsewhere) to create the file.
 
+```
 with open('my_table_challenge.txt','w') as f:
     f.write('# Each non-comment line in this file is supposed\n# to be either a tuple or a list\n')
     f.write('(1,2,3,4)\n') 
@@ -11,6 +12,7 @@ with open('my_table_challenge.txt','w') as f:
     f.write('[9,10,11,12]\n')
     f.write('(7)\n')
     f.write('(a,None,x,None)\n')
+```
 
 **Challenge:** Write a short program that reports whether each line in the file can be interpreted as a Python list or a tuple. Your program should report this exactly as follows (there is a tab-space `\t` after each `:`):
 
