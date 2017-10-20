@@ -5,7 +5,7 @@ Sticking to certain conventions for how to format code makes it easier to share 
 The best practice guidelines for Python are called PEP8:
 https://www.python.org/dev/peps/pep-0008/
 
-Once you know what these 
+Once you know what these conventions are, using them becomes increasingly automatic (because you see that everyone else uses them) and eventually makes sense.
 
 ## Code editors suitable for Python
 
