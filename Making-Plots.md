@@ -3,7 +3,7 @@
 `matplotlib` is a comprehensive package for making plots with Python. This notebook shows the basic steps to make a plot, including figure size, axis labels, font sizes and legends.
 
 Here are some other tutorials about `matplotlib`:
-- [matplotlib official sie](https://matplotlib.org/users/tutorials.html)
+- [matplotlib official site](https://matplotlib.org/users/tutorials.html)
 - [anaconda.org](https://anaconda.org/ijstokes/16-visualization-matplotlib/notebook)
 
 It's also worth looking at the gallery of examples [here](http://matplotlib.org/gallery.html).
