@@ -73,7 +73,7 @@ This second part of the course introduces some Python packages for scientific co
 
 - [A short introduction](http://nbviewer.jupyter.org/github/jupyter/notebook/blob/master/docs/source/examples/Notebook/Notebook%20Basics.ipynb)
 
-### Tutorials / Lecture notes
+### Selected tutorials / lecture notes (please add more!)
 - https://docs.python.org/3/tutorial/index.html
 - http://www.scipy-lectures.org/ (covers just about everything, not just scipy)
 - http://www.diveintopython.net/
