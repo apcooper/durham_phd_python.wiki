@@ -1,4 +1,4 @@
-[[Challenge description|Challenge 3]
+[[Challenge description|Challenge 3]]
 
 Table-reading exercise:
 
