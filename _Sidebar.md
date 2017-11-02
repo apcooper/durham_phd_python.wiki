@@ -9,6 +9,9 @@
    * [[Intro to numpy|Introduction to numpy]]
    * [[Making plots|Making Plots]]
    * [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
+* Additional notebooks
+   * [[Science Packages]]
+   * [[Astronomy Packages]]
 * Challenges
    * [[Challenge 1]]
    * [[Challenge 2]]
