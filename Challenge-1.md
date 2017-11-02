@@ -1,3 +1,5 @@
+# Making images
+
 This challenge is about writing a complete program to create a reasonably sophisticated plot with `matplotlib` using data randomly generated with `numpy`. It uses ideas from all of the notebooks plus some basic further investigation of the `numpy` and `matplotlib` documentation.
 
 Here is a table:
