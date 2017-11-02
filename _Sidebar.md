@@ -10,9 +10,9 @@
    * [[Making plots|Making Plots]]
    * [[Productivity, Performance and Profiling|Productivity, Performance and Profiling]]
 * Additional notebooks
-   * [[Science Packages]]
-   * [[Astronomy Packages]]
-   * [[More useful Packages|Other Packages Worth Investigating]]
+   * [[Science packages]]
+   * [[Astronomy packages]]
+   * [[Other packages|Other Packages Worth Investigating]]
 * Challenges
    * [[Challenge 1]]
    * [[Challenge 2]]
