@@ -28,5 +28,3 @@ File has 6 non-comment lines, 2 tuples and 2 lists
 ```
 
 Remember that everything you read directly will be a string. There is no need in this exercise to actually **convert** the lists to Python lists etc., only to check if they **look** like Python lists (clue: what characters define a list? What distinguishes a tuple?). The point of this exercise is writing a bit of code that does some non-trivial string processing of each line in a file.
-
-[[Solution|Challenge 3 Solution]]
