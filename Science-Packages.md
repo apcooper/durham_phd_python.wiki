@@ -1,4 +1,4 @@
-## `SciencePackages.ipynb`
+### [SciencePacakges.ipynb](../blob/master/SciencePackages.ipynb)
 
 This notebook provides less of
 a tutorial and more of a brief introduction to some useful tools that you can investigate for yourself:
@@ -10,4 +10,4 @@ a tutorial and more of a brief introduction to some useful tools that you can in
 - The Pandas package for data analysis (links only)
 - Packages for Markov Chain Monte Carlo (links only)
 
-Despite what it says, you shouldn't need to install any new packages yourself for this notebook.
+Despite what it says in the first section of the notebook, you shouldn't need to install any new packages yourself for this notebook.
