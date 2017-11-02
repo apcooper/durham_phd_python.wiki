@@ -1,4 +1,4 @@
-### DataInDataOut.ipynb
+[[Challenge description|Challenge 3]
 
 Table-reading exercise:
 
