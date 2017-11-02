@@ -12,6 +12,7 @@
 * Additional notebooks
    * [[Science Packages]]
    * [[Astronomy Packages]]
+   * [[More useful Packages|Other Packages Worth Investigating]]
 * Challenges
    * [[Challenge 1]]
    * [[Challenge 2]]
