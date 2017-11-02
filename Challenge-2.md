@@ -1,3 +1,5 @@
+# Matching large lists of integers
+
 At the end of the Numpy102 notebook, I introduced the `searchsorted` function to do bisection searches on sorted arrays. The point of this challenge is to put that idea to use.
 
 **Challenge**: Write a function `match` that takes two integer arrays, `A` and `B`, and returns an array `M` of the same length as `A` that contains, for each element in `A`, the index of the element with the same value in `B`. If no match is found in `B`, the corresponding element of `M` should be `-1`. You can assume that values in `B` are unique.
