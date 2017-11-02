@@ -2,7 +2,7 @@ In addition to the packages introduced in the Science and Astronomy notebooks, t
 
 ### Writing inline C
 
-#### Speeding up Python
+### Speeding up Python
 - NumExpr
 - Numba
 - PyPy (an alternative Python interpreter rather than a package)
@@ -10,14 +10,14 @@ In addition to the packages introduced in the Science and Astronomy notebooks, t
 Some tutorials/examples:
 - https://www.ibm.com/developerworks/community/blogs/jfp/entry/How_To_Compute_Mandelbrodt_Set_Quickly?lang=en
 
-#### 'Parallel' computing
+### Computing with multiple tasks in parallel
 - Multiprocessing
 - MPI4Py
 - Dask
 
-#### Machine Learning
+### Machine Learning
 - [AstroML](http://www.astroml.org/)
 
-#### Database systems that can work with less-structured data
+### Database systems that can work with less-structured data
 - ArangoDB 
 - MongoDB
