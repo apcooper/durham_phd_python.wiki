@@ -1,6 +1,6 @@
 In addition to the packages introduced in the Science and Astronomy notebooks, the following might prove useful: 
 
-### Writing inline C
+### Mixing C and Python
 - [scipy.weave](https://docs.scipy.org/doc/scipy-0.18.1/reference/tutorial/weave.html)
 
 ### Speeding up Python
