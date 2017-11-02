@@ -1,6 +1,6 @@
-[[Challenge description|Challenge 3]]
+# Reading files and processing text 
 
-Table-reading exercise:
+[[Challenge description|Challenge 3]]
 
 ```python
 data  = list()
