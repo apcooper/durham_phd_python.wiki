@@ -1,7 +1,7 @@
 In addition to the packages introduced in the Science and Astronomy notebooks, the following might prove useful: 
 
 ### Getting things from the internet
-- [requests](http://docs.python-requests.org/en/master/) (basic library for communication with http)
+- [requests](http://docs.python-requests.org/en/master/) (basic library for communication using http; this includes sending e.g. SQL requests to database servers)
 - [scrapy](https://scrapy.org/) (for 'scraping' web pages; not so useful for science)
 
 ### Speeding up Python
