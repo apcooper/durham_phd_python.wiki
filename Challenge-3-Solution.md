@@ -1,5 +1,3 @@
-Some of these may only be uploaded a week or so after the sessions...
-
 ### DataInDataOut.ipynb
 
 Table-reading exercise:
