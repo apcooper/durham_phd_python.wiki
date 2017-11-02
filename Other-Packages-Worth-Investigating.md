@@ -1,8 +1,14 @@
 In addition to the packages introduced in the Science and Astronomy notebooks, the following might prove useful: 
 
+### Writing inline C
+
 #### Speeding up Python
+- NumExpr
 - Numba
 - PyPy (an alternative Python interpreter rather than a package)
+
+Some tutorials/examples:
+- https://www.ibm.com/developerworks/community/blogs/jfp/entry/How_To_Compute_Mandelbrodt_Set_Quickly?lang=en
 
 #### 'Parallel' computing
 - Multiprocessing
