@@ -44,4 +44,3 @@ The *colormap* is **viridis**. What is special about this colormap?
 The image should look the same if you make it twice.
 
 The orientation of the CCD might prove tricky. Read the documentation of `imshow` carefully.
-
