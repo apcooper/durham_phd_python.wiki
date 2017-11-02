@@ -2,6 +2,7 @@ In addition to the packages introduced in the Science and Astronomy notebooks, t
 
 #### Speeding up Python
 - Numba
+- PyPy (an alternative Python interpreter rather than a package)
 
 #### 'Parallel' computing
 - Multiprocessing
